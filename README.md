@@ -12,7 +12,11 @@ The central hypothesis is that NRI's business knowledge, core systems, cloud/dat
 
 Start with the [final assessment](08-synthesis/final-assessment.md), [strengths and risks](08-synthesis/strengths-risks.md), and [watchlist](08-synthesis/watchlist.md). These are dated research findings, not newly verified facts from this README translation.
 
-## Latest evidence review — 2026-10-31
+## Latest evidence review (2026-11-30)
+
+The [November primary-source update](sources/2026-11-official-update.md) covers the AIsure/CORE insurance AI launch, NRI’s IT adoption survey, NRI Secure’s defensive OT and cloud certification offerings, and the November share repurchase. It distinguishes company-reported pilots and surveys from production outcomes and business performance.
+
+## Previous evidence review (2026-10-31)
 
 The [financial update](02-financial-market/financial-performance.md) incorporates the October 29 interim results and revised company forecasts. The [NRI Secure backfill](sources/nri-secure-2026-backfill.md) records January–October coverage and remaining limitations. Historical chapters remain dated snapshots, not a claim that every statement was revalidated.
 
