@@ -6,7 +6,7 @@
 
 | 企業 | 研究入口 | 最新の記録 |
 |---|---|---|
-| 野村総合研究所（NRI） | [NRI研究](nri/README.ja.md) | [11月公式資料差分](sources/2026-11-official-update.md)・[月次監視](sources/latest-source-monitor.md) |
+| 野村総合研究所（NRI）・NRIセキュア | [NRI研究](nri/README.ja.md) | [2026年の公開情報索引](nri/2026-timeline.md)（12/24時点）・[月次監視](sources/latest-source-monitor.md) |
 | Sakana AI | [Sakana AI研究](sakana-ai/README.md) | [2026年の公開情報索引](sakana-ai/2026-timeline.md)（12/23時点） |
 
 ## 研究方針

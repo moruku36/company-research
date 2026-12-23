@@ -1,43 +1,44 @@
-# NRI 2026 Company Analysis
+# NRI and NRI Secure — Company Research (2026)
 
-[English](README.md) | [日本語](README.ja.md) | [Company research](../README.md)
+[日本語](README.ja.md) | [Company research](../README.md)
 
-A public-source research repository on Nomura Research Institute's management, financial performance, AI/AX strategy, governance, competition, and market evaluation. Its findings are dated snapshots, with a monthly source monitor for review candidates.
+**Public-source review: 24 December 2026 (JST).** [2026 chronology (159 entries, Japanese)](2026-timeline.md)
 
-## Research approach
+## 2026 developments at a glance
 
-The recorded analysis baseline is 2026-09-25. It distinguishes disclosed results, company targets, and analytical hypotheses. It uses public information only and excludes internal company, client, and personal information.
+```mermaid
+flowchart LR
+    F[Consulting and core IT] --> A[AI business transformation]
+    F --> D[AI-assisted development]
+    M[Model access and governance] --> A
+    D --> O[Production operations]
+    S[NRI Secure: diagnosis, SOC, governance] --> O
+    S --> A
+    A --> R[Customer and business outcomes]
+    O --> R
+```
 
-The central hypothesis is that NRI's business knowledge, core systems, cloud/data capability, security, governance, and production operations can support its AX transition. Evaluation depends on customer outcomes, recurring revenue, margins, productivity effects, and overseas recovery.
+Conceptual summary based on announcements; not a claim that products are integrated or outcomes are independently verified.
 
-Start with the [final assessment](../08-synthesis/final-assessment.md), [strengths and risks](../08-synthesis/strengths-risks.md), and [watchlist](../08-synthesis/watchlist.md). These are dated research findings, not newly verified facts from this README translation.
+| Area | Key developments | Primary evidence |
+|---|---|---|
+| Management and finance | 2026–2028 plan; latest interim results and separate forecast revisions on October 29. | [Plan](https://ir.nri.com/jp/ir/library/businessplan.html) · [Financial results](https://ir.nri.com/jp/ir/library/financial.html) |
+| AI business transformation | AFT, joint work with Mitsubishi Heavy Industries, insurance AI and AI marketer consulting. | [AFT](https://www.nri.com/jp/news/newsrelease/20260803_1.html) · [AI marketer](https://www.nri.com/jp/news/newsrelease/20261222_1.html) |
+| AI platform | Claude Partner Network reseller; commercial LiteLLM and Japanese support. QUMOA integration completed; YUIAI planned. | [Claude](https://www.nri.com/jp/news/info/20261215_1.html) · [LiteLLM](https://www.nri.com/jp/news/info/20261216_1.html) |
+| Development and operations | Java modernization and mPLAT/Flux introduced in December. Code size reduction is company-tested; up to 60% maintenance effort reduction is conditional estimation, not achieved customer savings. | [Modernization](https://www.nri.com/jp/news/newsrelease/20261208_1.html) · [Operations](https://www.nri.com/jp/news/info/20261207_1.html) |
+| Knowledge and ontology | NRI explains the use of business concept definitions and relationships to complement document retrieval. | [Ontology](https://www.nri.com/jp/media/column/scs_blog/20261210.html) |
+| NRI Secure | Frontier-AI vulnerability assessment, domestic data handling, AgenticBlue-assisted SOC, OT assessment, NIS2 and ISO certification support, AI security training. | [News archive](https://www.nri-secure.co.jp/news) · [OT](https://www.nri-secure.co.jp/news/2026/1117) · [Training](https://www.nri-secure.co.jp/news/2026/1208) |
 
-## Latest evidence review (2026-11-30)
+## Research questions for 2027
 
-The [November primary-source update](../sources/2026-11-official-update.md) covers the AIsure/CORE insurance AI launch, NRI’s IT adoption survey, NRI Secure’s defensive OT and cloud certification offerings, and the November share repurchase. It distinguishes company-reported pilots and surveys from production outcomes and business performance.
+- Can business knowledge, core systems, model governance, and production delivery create measurable customer ROI and recurring revenue?
+- Can modernization and AI-assisted development translate into sustainable margins, not just lower effort estimates?
+- Can NRI Secure convert increased demand into measurable security outcomes, and can overseas profitability improve?
 
-## Previous evidence review (2026-10-31)
+## Detailed analysis and recurring updates
 
-The [financial update](../02-financial-market/financial-performance.md) incorporates the October 29 interim results and revised company forecasts. The [NRI Secure backfill](../sources/nri-secure-2026-backfill.md) records January–October coverage and remaining limitations. Historical chapters remain dated snapshots, not a claim that every statement was revalidated.
+[Management](../01-management) · [Financial markets](../02-financial-market) · [AI/AX](../03-ai-ax) · [Governance](../04-governance) · [Competition](../05-competition) · [External views](../06-external-view) · [People](../07-people-work) · [Synthesis](../08-synthesis)
 
-## Monthly refresh
+[Historical Japanese analysis and operational instructions](2026-analysis-archive.ja.md) · [November review](../sources/2026-11-official-update.md) · [NRI Secure backfill](../sources/nri-secure-2026-backfill.md) · [Primary sources](../sources/official-sources.md) · [Monthly source monitor](../sources/latest-source-monitor.md).
 
-The Monthly NRI Source Monitor is scheduled for the first day of each month at 09:15 JST. It checks 18 sources, writes source-monitor records, and creates review issues when new primary material or important fetch failures are detected. Analysis text is updated only after evidence review.
-
-[Official sources](../sources/official-sources.md) · [Latest monitor record](../sources/latest-source-monitor.md) · [Monitor implementation](../scripts/nri_source_monitor.py).
-
-
-## Contents
-
-- [01-management/](../01-management)
-- [02-financial-market/](../02-financial-market)
-- [03-ai-ax/](../03-ai-ax)
-- [04-governance/](../04-governance)
-- [05-competition/](../05-competition)
-- [06-external-view/](../06-external-view)
-- [07-people-work/](../07-people-work)
-- [08-synthesis/](../08-synthesis)
-
-## Detailed documentation
-
-The [Japanese guide](README.ja.md) retains the complete original setup instructions, configuration, examples, project status, and limitations. Supporting documents keep their existing language.
+The existing chapters remain dated snapshots; the public-source monitor runs on the first day of each month at 09:15 JST. This is independent research using public information, not an official statement of either company.

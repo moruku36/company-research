@@ -6,7 +6,7 @@ Independent research on companies, strategy, AI products and implementation, gov
 
 | Company | Research | Latest evidence |
 |---|---|---|
-| Nomura Research Institute (NRI) | [NRI overview](nri/README.md) | [November source review](sources/2026-11-official-update.md) · [Monthly source monitor](sources/latest-source-monitor.md) |
+| Nomura Research Institute (NRI) & NRI Secure | [NRI overview](nri/README.md) · [日本語](nri/README.ja.md) | [2026 chronology](nri/2026-timeline.md), as of Dec 24 · [Monthly monitor](sources/latest-source-monitor.md) |
 | Sakana AI | [Sakana AI overview](sakana-ai/README.en.md) · [日本語](sakana-ai/README.md) | [2026 chronology](sakana-ai/2026-timeline.md), as of Dec 23 |
 
 ## Research policy
