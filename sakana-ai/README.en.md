@@ -2,7 +2,12 @@
 
 [日本語](README.md) | [Company research](../README.md)
 
-Snapshot: 23 December 2026 (JST). [Full chronology in Japanese](2026-timeline.md): 92 entries listed on the official blog and three additional primary-source entries. The first is January 5 and the latest December 23. Japanese/English duplicate announcements are kept as separate publication rows, not separate corporate events.
+Snapshot: 25 December 2026 (JST). [Full chronology in Japanese](2026-timeline.md): 94 entries listed on the official blog and three additional primary-source entries. The first is January 5 and the latest December 25. Japanese/English duplicate announcements are kept as separate publication rows, not separate corporate events.
+
+## 25 December updates
+
+- [NII agreement](https://sakana.ai/nii-press-release/): research into integrating LLM-jp with Fugu, including task allocation and secure handling. Pilot access for researchers is planned for 2027.
+- [NEDO selection](https://sakana.ai/nedo-sawara/): planned development of language and world models from pretraining, supported by agentic research and linked to Sawara. This is a selection announcement, not a completed model release.
 
 ## Key developments
 

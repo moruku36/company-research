@@ -2,7 +2,11 @@
 
 [English](README.md) | [企業研究トップ](../README.ja.md)
 
-**公開情報確認基準日：2026-12-24（JST）**　[2026年の公開情報索引：159行](2026-timeline.md)
+**公開情報確認基準日：2026-12-25（JST）**　[2026年の公開情報索引：165行](2026-timeline.md)
+
+## 12月25日更新
+
+[自動運転の実証レビュー](https://www.nri.com/jp/media/journal/20261225.html)・[金融市場の解説](https://www.nri.com/jp/media/column/financial_business_trends/20261225.html)等を索引に追加。12/24の[Claude英語発表](https://www.nri.com/en/news/info/20261224_1.html)は12/15の既存発表と同一事象。[資産運用年次資料](https://www.nri.com/en/knowledge/publication/jamb_2026/01.html)はAI統制も扱う。NRIセキュアのニュース・ブログでは12/24〜25掲載の新規項目を今回の確認範囲では確認できなかった。
 
 ## 2026年の見取り図
 

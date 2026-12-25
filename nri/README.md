@@ -2,7 +2,11 @@
 
 [日本語](README.ja.md) | [Company research](../README.md)
 
-**Public-source review: 24 December 2026 (JST).** [2026 chronology (159 entries, Japanese)](2026-timeline.md)
+**Public-source review: 25 December 2026 (JST).** [2026 chronology (165 entries, Japanese)](2026-timeline.md)
+
+## 25 December update
+
+The chronology adds six public-source rows dated 24–25 December, including the [English Claude reseller announcement](https://www.nri.com/en/news/info/20261224_1.html) (the same event as the 15 December Japanese announcement), [asset management annual publication](https://www.nri.com/en/knowledge/publication/jamb_2026/01.html), and [autonomous mobility trial review](https://www.nri.com/jp/media/journal/20261225.html). No new NRI Secure news/blog entries dated 24–25 December were found in the sources checked.
 
 ## 2026 developments at a glance
 
