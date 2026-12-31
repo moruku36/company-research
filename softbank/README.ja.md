@@ -2,7 +2,7 @@
 
 [English](README.md) | [企業研究トップ](../README.ja.md)
 
-**公開情報の確認基準日：2026-12-25 JST**
+**公開情報の確認基準日（JST）：ソフトバンク株式会社 2026-12-25／ソフトバンクグループ 2026-12-31**
 
 | 法人 | 位置付け | 2026年公開情報索引 |
 |---|---|---|
@@ -34,6 +34,8 @@ flowchart LR
 | グループの戦略 | OpenAI追加投資は2月方針発表後、4月・7月・10月に段階実行。投資と事業会社の製品売上を混同しない。 | [追加出資](https://group.softbank/news/press/20260227)・[10月実行](https://group.softbank/news/press/20261001) |
 | グループの基盤投資 | SB Neo設立、DigitalBridge買収完了、海外AIデータセンター計画。計画容量と現稼働容量は別。 | [SB Neo](https://group.softbank/news/press/20260702)・[DigitalBridge](https://group.softbank/news/press/20260930)・[フランス](https://group.softbank/news/press/20260531_0) |
 | 資本と収益 | グループのNAV・負債・資金調達・投資価値と、事業会社の連結営業実績を別々に確認する。 | [グループ11月決算](https://group.softbank/event/earnings_2026q2) |
+
+12/2 [株主通信](https://group.softbank/media/Project/sbg/sbg/pdf/ir/investors/business_reports/business-report_fy2026_01_ja.pdf) の本文を確認。9月末NAV59.8兆円、LTV15.9%、手元流動性5.0兆円は9月末時点の値で、年末評価額ではない。12/31の公式一覧確認ではグループの12/2以降の新規掲載を確認できなかった。
 
 ## 今後の観測点（分析仮説）
 - 通信の収益基盤からAI基盤・業務支援へ拡大する際に、稼働率、単位計算費用、継続利用、収益性がどこまで改善するか。
