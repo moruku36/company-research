@@ -2,10 +2,12 @@
 
 [English](README.en.md) | [企業研究トップ](../README.ja.md)
 
-**確認基準日：2026-12-25（JST）**　[時系列索引：公式ブログ94記事＋外部一次資料3件](2026-timeline.md)
+**確認基準日：2026-12-31（JST）**　[時系列索引：公式ブログ95記事＋補足一次資料6件](2026-timeline.md)
 
-## 12月25日の追加発表
+## 12月末の追加確認
 
+- [Applied Research Engineerの役割](https://sakana.ai/defense-are-interview-2026/)：顧客課題からAI採用の判断、設計、実装、検証を担当する職種を紹介。採用記事であり定量成果ではない。
+- [Namazuの提供経路拡大](https://pepabo.com/news/press/202612211300/)・[顧客側のシミュレーション検証](https://monoai.co.jp/31157)：第三者の公式発表を追加。サービス提供と実施設での業務成果は区別。
 - [NIIとの協定](https://sakana.ai/nii-press-release/)：国産オープンLLMのLLM-jpをFuguへ組み込み、タスク分担・安全性を研究。2027年の研究機関向け試験提供は計画段階。
 - [NEDO事業採択](https://sakana.ai/nedo-sawara/)：自社事前学習による言語・世界モデル、AIエージェントを使う開発を進める。Sawaraと連携する計画で、モデル公開済みではない。
 
@@ -29,7 +31,7 @@ flowchart LR
 |---|---|---|
 | モデル・開発基盤 | 6月Fugu提供、8月Namazu API、9月Fugu Max/Ultra v2、12月Fugu Max v2とSakana Codeの公開。Code中核・CLIはApache-2.0。12/15時点、CodeデスクトップはmacOS、CLIはmacOS/Linux。 | [Fugu](https://sakana.ai/fugu-release/)・[Namazu API](https://sakana.ai/namazu-api/)・[Code](https://sakana.ai/sakana-code-release/) |
 | 日本語・国内運用 | Namazu SmallはNVIDIA Nemotron 3 Nanoを土台とした30Bモデル。オンプレ提供の詳細は2027年1月以降に予定変更。Sawara小規模モデルは2027年春予定で、両者を混同しない。 | [Namazu Small](https://sakana.ai/namazu-small/)・[日立](https://sakana.ai/hitachi-sakanaai/) |
-| 自律型業務製品 | Marlinの4月β・6月商用提供、秋以降Chat/Marlinの更新とAquarium、法人API早期アクセス、12月アプリ。 | [Marlin](https://sakana.ai/marlin-release/)・[Aquarium](https://sakana.ai/aquarium-release/)・[API](https://sakana.ai/api-platform-earlyaccess/) |
+| 自律型業務製品 | Marlinの4月β・6月商用提供、秋以降Chat/Marlinの更新とAquarium、法人APIは10月の早期アクセスから12/1の正式提供告知へ移行（申込企業に順次案内）、12月アプリ。 | [Marlin](https://sakana.ai/marlin-release/)・[Aquarium](https://sakana.ai/aquarium-release/)・[API早期アクセス](https://sakana.ai/api-platform-earlyaccess/)・[法人API](https://sakana.ai/api-platform/) |
 | 金融実装 | MUFGは融資支援の概念実証から実案件検証へ、SMBCは提案書作成支援の実務適用を開始、大和証券は資産管理業務支援の開発を本格化。全社導入や定量効果は発表の段階ごとに区別。 | [MUFG](https://sakana.ai/mufg-ai-lending/)・[SMBC](https://sakana.ai/smbc-proposal-ai/)・[大和](https://sakana.ai/daiwa-shoken-full-scale/) |
 | 顧客実装 | Evidence FinderのNamazu採用。DeNAは12/14取材時点のMarlin利用が約70人で、初期調査などに使用。投資判断への定量寄与は未測定。 | [医療](https://sakana.ai/namazu-aillis/)・[DeNA](https://sakana.ai/dena-marlin/) |
 | 研究 | AI ScientistのNature掲載、RSI Lab、MASS、Agentic Scientist、FIG、Applied Research Lab。研究を製品・実務課題へ還元する方向。 | [AI Scientist](https://sakana.ai/ai-scientist-nature/)・[RSI](https://sakana.ai/rsi-lab/)・[MASS](https://sakana.ai/mass/)・[Applied Research](https://sakana.ai/applied-research-lab/) |

@@ -2,45 +2,61 @@
 
 [NRI企業研究トップ](README.ja.md) | [リポジトリトップ](../README.ja.md) | [Sakana AI索引](../sakana-ai/2026-timeline.md)
 
-**確認日：2026-12-25（JST）**。対象期間は2026-01-01〜12-25。12/24朝時点の索引を保持し、12/24〜25の公開資料6行を追記。公式の [NRIニュース・お知らせ](https://www.nri.com/jp/news/) の2026年表示78項目、[NRIセキュアニュース](https://www.nri-secure.co.jp/news) の2026年全51項目、[NRI IRニュース](https://ir.nri.com/jp/ir/news.html) の2026年表示33項目に、主要な解説・研究・IR Dayなど8資料を補足。重複掲載11件を統合し、当初159行、今回165行。NRIとNRIセキュアは発表主体を区別し、グループ・共同発表を明示する。親会社3/12・子会社3/13の新社長告知は別掲載として記録し、同一人事の関連資料であることを明記。
+**確認日：2026-12-31（JST）**。対象期間は2026-01-01〜12-31。12/25版の165行を保持し、12月の公開解説16行を追加、既存7行の出典内容を精査。公式の [NRIニュース・お知らせ](https://www.nri.com/jp/news/) の2026年表示78項目、[NRIセキュアニュース](https://www.nri-secure.co.jp/news) の2026年全51項目、[NRI IRニュース](https://ir.nri.com/jp/ir/news.html) の2026年表示33項目に、主要な解説・研究・IR Dayなど8資料を補足。重複掲載11件を統合し、当初159行、12/25版165行、今回181行。NRIとNRIセキュアは発表主体を区別し、グループ・共同発表を明示する。親会社3/12・子会社3/13の新社長告知は別掲載として記録し、同一人事の関連資料であることを明記。
 
-日付は原則掲載・発表日。主な12月のAI関連発表は本文を確認し、その他は公式一覧の日付・見出し・リンクに基づく短い独自の要約。IR資料も一覧掲載を確認し、全PDF本文を新たに精読したとはしない。ニュース一覧外の全コラム、論文、動画、セミナー、報道、後日掲載は網羅していない。会社発表・第三者評価・予想・実証・提供開始を区別する。NRIの全年度分析が12/25に再検証されたわけではない。12/25の差分確認では公式JPニュース検索結果とトップ（最新表示12/22）、IR一覧（最新12/4）、セキュアニュース（最新12/21、12月3件）・ブログ（最新12/23）、英語トップおよび研究・解説検索を確認した。JPニュースは静的取得で一覧が表示されなかったため、差分なしを完全に保証しない。
+日付は原則掲載・発表日。主な12月のAI関連発表は本文を確認し、その他は公式一覧の日付・見出し・リンクに基づく短い独自の要約。IR資料も一覧掲載を確認し、全PDF本文を新たに精読したとはしない。ニュース一覧外の全コラム、論文、動画、セミナー、報道、後日掲載は網羅していない。会社発表・第三者評価・予想・実証・提供開始を区別する。NRIの全年度分析が12/31に再検証されたわけではない。12/25の差分確認では公式JPニュース検索結果とトップ（最新表示12/22）、IR一覧（最新12/4）、セキュアニュース（最新12/21、12月3件）・ブログ（最新12/23）、英語トップおよび研究・解説検索を確認した。JPニュースは静的取得で一覧が表示されなかったため、差分なしを完全に保証しない。12/31確認では、[JPトップ](https://www.nri.com/jp/)、[IR一覧](https://ir.nri.com/jp/ir/news.html)、[NRIメディア新着](https://communication.nri.com/jp/media/latest/index.html)（最新12/28）、[NRIセキュアブログ](https://www.nri-secure.co.jp/blog)（最新12/23）、ニュース（最新12/21）、英語トップ・刊行物を照合。12/4訂正報告書5本の本文、12月の未収録の主要コラム・ブログおよび12/23既存2行の本文を確認した。詳しくは[12月差分台帳](../sources/2026-12-official-update.md)。
 
-## 12月 (31件)
+## 12月 (47件)
 
 | 日付 | 発表主体 | 分類 | 発表・内容 | 出典 |
 |---|---|---|---|---|
+| 2026-12-28 | NRI | 解説・AI | AI検索・対話を介した顧客接点について、AEO/GEOの現状測定、情報整備、継続評価を提案。新サービスの発表や売上成果ではない。 | [公式](https://communication.nri.com/jp/media/column/scs_blog/20261228.html) |
+| 2026-12-28 | NRI | 解説・金融 | AI投資を支える借入・プライベートクレジットの拡大と資金循環のリスクを論じる。筆者の見解。 | [公式](https://www.nri.com/jp/media/column/kiuchi/20261228_2.html) |
+| 2026-12-28 | NRI | 解説・経済 | 2027年度予算案について一時的な財源と持続可能性を分析。筆者の見解。 | [公式](https://www.nri.com/jp/media/column/kiuchi/20261228.html) |
+| 2026-12-28 | NRI | 解説・金融 | 日銀会合の意見を踏まえ、為替・物価と追加利上げの不確実性を論じる。筆者の見解。 | [公式](https://communication.nri.com/jp/media/column/kiuchi/20261228_3.html) |
+| 2026-12-28 | NRI | 解説・経済 | 米国の対外政策をめぐる地政学的緊張と日本の為替・貿易へのリスクを論じる。筆者の見解。 | [公式](https://communication.nri.com/jp/media/column/kiuchi/20261228_4.html) |
 | 2026-12-25 | NRI | 解説・技術 | 日産等との横浜の自動運転実証（レベル4を想定したレベル2走行）を振り返り、事業者連携と異常時運用の課題を整理。 | [公式](https://www.nri.com/jp/media/journal/20261225.html) |
 | 2026-12-25 | NRI | 解説・金融 | 2027年のNISA制度変更と資産形成・活用への影響を分析。市場規模は筆者試算であり実績ではない。 | [公式](https://www.nri.com/jp/media/column/financial_business_trends/20261225.html) |
+| 2026-12-25 | NRI | 解説・AI統制 | G20後のAI安全性と国際協調、規制案の論点を整理。成立済みの法制度として扱わない。 | [公式](https://communication.nri.com/jp/media/column/kiuchi/20261225.html) |
 | 2026-12-24 | NRI | AI・提携（英語版） | 12/15のClaude Partner Networkの正規リセラー参加を英語で発表。別契約・別イベントとは数えない。 | [公式](https://www.nri.com/en/news/info/20261224_1.html) |
 | 2026-12-24 | NRI | 研究・金融 | 日本の資産運用業界に関する年次英語レポートを刊行。AIガバナンス、取引業務外部委託、トークン化も扱う（目次確認）。 | [公式](https://www.nri.com/en/knowledge/publication/jamb_2026/01.html) |
 | 2026-12-24 | NRI | 解説・ESG | 国連の次期事務総長選の停滞と地政学的分断を踏まえ、持続可能性への地域単位の対応を論じる。 | [公式](https://www.nri.com/jp/media/column/beyond_2030_agenda_research/20261224.html) |
 | 2026-12-24 | NRI | 解説・経済 | 2027年度の予算・国債発行と財政への市場の信認を論じる。筆者の分析であり実績の予測を保証しない。 | [公式](https://www.nri.com/jp/media/column/kiuchi/20261224.html) |
-| 2026-12-23 | NRI | 解説・ガバナンス | AI以降の新興技術も対象とする、段階的で見直し可能なセキュリティ統制の解説。 | [公式](https://www.nri.com/jp/media/journal/20261223.html) |
-| 2026-12-23 | NRIセキュア | ブログ・研究 | NEDOのAI時代のサイバーセキュリティ関連コンテストを紹介（公式ブログ一覧で日付・リンク確認、本文未取得）。 | [公式](https://www.nri-secure.co.jp/blog/nedo-contest) |
+| 2026-12-23 | NRI Journal（NRIセキュア執筆） | 解説・ガバナンス | 新興技術の各段階でリスクを評価し、定期的な利用状況とリスクの見直しを上位方針で定め、対策を柔軟に改定する考え方を解説。 | [公式](https://www.nri.com/jp/media/journal/20261223.html) |
+| 2026-12-23 | NRIセキュア | ブログ・研究 | NEDOのサイバー対策・AI統制・脆弱性対応の3テーマの公募を紹介（本文確認、募集案内であり製品成果ではない）。 | [公式](https://www.nri-secure.co.jp/blog/nedo-contest) |
+| 2026-12-23 | NRI | 解説・経済 | 米国の半導体輸出管理をめぐる議論と日本企業への潜在的な影響を分析。記事時点の筆者見解。 | [公式](https://communication.nri.com/jp/media/column/kiuchi/20261223.html) |
 | 2026-12-22 | NRI | 組織 | 社員異動を公表。 | [公式](https://www.nri.com/data/jp/news/files/000069441.pdf) |
 | 2026-12-22 | NRI | AI・事業 | 顧客企業のマーケティング知識を体系化するAIマーケター支援を開始。PoCから適用範囲を段階的に拡張。 | [公式](https://www.nri.com/jp/news/newsrelease/20261222_1.html) |
 | 2026-12-21 | NRI | 調査 | 就業者負担軽減支援金の対象者像を分析。 | [公式](https://www.nri.com/jp/news/newsrelease/20261221_1.html) |
 | 2026-12-21 | NRI | ESG | CDPの気候変動・水セキュリティ評価でAリスト選定。 | [公式](https://www.nri.com/jp/news/info/20261221_1.html) |
 | 2026-12-21 | NRIセキュア | 製品・受賞 | クリプト便とAccess CheckがITトレンドの該当部門で首位。資料請求数ベース。 | [公式](https://www.nri-secure.co.jp/news/2026/1221) |
+| 2026-12-21 | NRI | 解説・AI開発 | 11/25開催ウェビナーの報告。本番適用に向け目的、ROI、開発環境、品質と承認の論点を整理。工数削減値は会社試算。 | [公式](https://communication.nri.com/jp/media/column/scs_blog/20261221.html) |
+| 2026-12-21 | NRI | 解説・AI | 生活や金融の顧客接点がAIエージェントへ移る未来像と、それを支える信頼・安全性を論じる。経営役の見解。 | [公式](https://communication.nri.com/jp/media/journal/20261221.html) |
+| 2026-12-21 | NRI | 解説・金融 | AI計算資源に関わる出資、需要、保証の資金循環と信用リスクを分析。筆者の見解。 | [公式](https://communication.nri.com/jp/media/column/kiuchi/20261221.html) |
+| 2026-12-21 | NRIセキュア | ブログ・人材 | 高度専門人材のキャリアとAIによる診断・業務変革を紹介。公開インタビューであり効果の定量評価ではない。 | [公式](https://www.nri-secure.co.jp/blog/interview-chief-expert-ai-transformation) |
+| 2026-12-18 | NRIセキュア | ブログ・AI統制 | 生成AIによるセキュリティ評価で、根拠と対象の対応、不足事項、評価条件、対策条件を整理し、人の判断領域を分ける。 | [公式](https://www.nri-secure.co.jp/blog/genai-security-assessment) |
 | 2026-12-16 | NRI | AI基盤 | LiteLLMの商用ライセンスと日本語サポートを開始。QUMOAへ組み込み済み、YUIAIは今後対応予定。 | [公式](https://www.nri.com/jp/news/info/20261216_1.html) |
 | 2026-12-16 | NRIセキュア | ブログ・AI運用 | Agentic SOCにおける人とAIの役割分担・導入上の論点を解説。 | [公式](https://www.nri-secure.co.jp/blog/agentic-soc-guide) |
 | 2026-12-15 | NRI | AI・提携 | Claude Partner Networkの正規リセラーに参加。Bedrock経由の提供・組織導入支援を強化。 | [公式](https://www.nri.com/jp/news/info/20261215_1.html) |
 | 2026-12-14 | NRIセキュア | ブログ・ガバナンス | ISACA CEOとの対談でAIリスクと経営責任・人材育成を議論。 | [公式](https://www.nri-secure.co.jp/blog/interview-isaca-nris-2026) |
 | 2026-12-10 | NRI | 解説・AI | オントロジーによる概念・関係・業務規則の構造化とベクトルRAGの補完を論じる。全案件への効果保証ではない。 | [公式](https://www.nri.com/jp/media/column/scs_blog/20261210.html) |
+| 2026-12-10 | NRIセキュア | ブログ・研究 | 北米・日本の時差を活用する開発連携と、モデルに依存しない全体の安全設計を紹介。公開インタビュー。 | [公式](https://www.nri-secure.co.jp/blog/24h-development-cycle) |
 | 2026-12-09 | NRIセキュア | 調査・ガバナンス | 経営者等への面談からサイバーリスクの経営判断を7項目に整理したCyber Decisions 2026を公開。 | [公式](https://www.nri-secure.co.jp/news/2026/1209) |
 | 2026-12-09 | NRI | 解説・AI | AIの業務実装・運用を支える安全性と統制について紹介。 | [公式](https://www.nri.com/jp/media/journal/professional/KenSato.html) |
 | 2026-12-08 | NRI | AI開発 | レガシー資産を保守しやすいJavaへ刷新するリライト提供。コード量削減は検証例、保守工数削減は試算。 | [公式](https://www.nri.com/jp/news/newsrelease/20261208_1.html) |
 | 2026-12-08 | NRIセキュア | AI・人材 | AI利用者、開発者、セキュリティ管理者向けの研修体系を提供開始。 | [公式](https://www.nri-secure.co.jp/news/2026/1208) |
+| 2026-12-08 | NRIセキュア | ブログ・人材 | Wiz Cloudの社内演習・CTFを実施。マネジメント層を含む学習事例であり顧客成果の測定ではない。 | [公式](https://www.nri-secure.co.jp/blog/wiz-ctf) |
 | 2026-12-07 | NRI | AI運用 | mPLAT/Flux提供。AIと運用ツールを連携して本番受入れ・障害対応等の自動化を支援。 | [公式](https://www.nri.com/jp/news/info/20261207_1.html) |
 | 2026-12-04 | NRI | 調査 | 年収の壁見直し後に収入を増やした人の割合を調査。 | [公式](https://www.nri.com/jp/news/newsrelease/20261204_1.html) |
-| 2026-12-04 | NRI | IR・訂正 | 第61期の有価証券報告書訂正を公表。 | [公式](https://ir.nri.com/jp/ir/news/auto_20261204155800_S100ZM3M/pdfFile.pdf) |
-| 2026-12-04 | NRI | IR・訂正 | 第60期の有価証券報告書訂正を公表。 | [公式](https://ir.nri.com/jp/ir/news/auto_20261204155500_S100ZM3J/pdfFile.pdf) |
-| 2026-12-04 | NRI | IR・訂正 | 第59期の有価証券報告書訂正を公表。 | [公式](https://ir.nri.com/jp/ir/news/auto_20261204155200_S100ZM3F/pdfFile.pdf) |
-| 2026-12-04 | NRI | IR・訂正 | 第58期の有価証券報告書訂正を公表。 | [公式](https://ir.nri.com/jp/ir/news/auto_20261204154900_S100ZM3E/pdfFile.pdf) |
-| 2026-12-04 | NRI | IR・訂正 | 第57期の有価証券報告書訂正を公表。 | [公式](https://ir.nri.com/jp/ir/news/auto_20261204154500_S100ZM3C/pdfFile.pdf) |
+| 2026-12-04 | NRI | IR・訂正 | 第61期の有価証券報告書のEYネットワーク監査・非監査報酬の開示を訂正（本文2ページ目確認）。 | [公式](https://ir.nri.com/jp/ir/news/auto_20261204155800_S100ZM3M/pdfFile.pdf) |
+| 2026-12-04 | NRI | IR・訂正 | 第60期の有価証券報告書のEYネットワーク監査・非監査報酬の開示を訂正（本文2ページ目確認）。 | [公式](https://ir.nri.com/jp/ir/news/auto_20261204155500_S100ZM3J/pdfFile.pdf) |
+| 2026-12-04 | NRI | IR・訂正 | 第59期の有価証券報告書のEYネットワーク監査・非監査報酬の開示を訂正（本文2ページ目確認）。 | [公式](https://ir.nri.com/jp/ir/news/auto_20261204155200_S100ZM3F/pdfFile.pdf) |
+| 2026-12-04 | NRI | IR・訂正 | 第58期の有価証券報告書のEYネットワーク監査・非監査報酬の開示を訂正（本文2ページ目確認）。 | [公式](https://ir.nri.com/jp/ir/news/auto_20261204154900_S100ZM3E/pdfFile.pdf) |
+| 2026-12-04 | NRI | IR・訂正 | 第57期の有価証券報告書のEYネットワーク監査・非監査報酬の開示を訂正（本文2ページ目確認）。 | [公式](https://ir.nri.com/jp/ir/news/auto_20261204154500_S100ZM3C/pdfFile.pdf) |
+| 2026-12-04 | NRIセキュア | ブログ・AI運用 | CODE BLUEの講演報告。AgenticBlueの商用SOC利用と、対象を限定した社内計測（対応時間40%減、AI単独判定と人の一致84%）を紹介。人が最終確認。 | [公式](https://www.nri-secure.co.jp/blog/code-blue-2026-agentic-soc) |
 | 2026-12-02 | NRI | 金融・提携 | Digital AssetとCanton Networkを活用するトークン化資産提供の基本合意。 | [公式](https://www.nri.com/jp/news/info/20261202_1.html) |
 | 2026-12-02 | NRI | 業務システム | Coupaと間接材購買向けの導入標準モデルを共同構築し提供。 | [公式](https://www.nri.com/jp/news/newsrelease/20261202_1.html) |
+| 2026-12-02 | NRIセキュア | ブログ・運用 | SASEのPoCと本番で異なる課題を論じ、コンポーネントと運用担当の責任分界を設計段階で整理することを推奨。 | [公式](https://www.nri-secure.co.jp/blog/sase) |
 
 ## 11月 (16件)
 

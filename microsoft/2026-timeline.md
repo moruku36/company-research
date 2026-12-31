@@ -2,21 +2,40 @@
 
 [企業研究トップ](../README.ja.md) | [Microsoft概要](README.ja.md) | [日本語発表索引](japan-2026-timeline.md)
 
-**確認基準日：2026-12-25 JST。** 対象は2026-01-01〜12-25。米国Microsoft Corporationの公表資料を収録する。日本法人の発表は別索引を参照。
+**確認基準日：2026-12-31 JST。** 対象は2026-01-01〜12-31。米国Microsoft Corporationの公表資料を収録する。日本法人の発表は別索引を参照。
 
 - [Official Microsoft Blogの2026年アーカイブ](https://blogs.microsoft.com/blog/2026/)全6頁 ([2](https://blogs.microsoft.com/blog/2026/page/2/)・[3](https://blogs.microsoft.com/blog/2026/page/3/)・[4](https://blogs.microsoft.com/blog/2026/page/4/)・[5](https://blogs.microsoft.com/blog/2026/page/5/)・[6](https://blogs.microsoft.com/blog/2026/page/6/)) の48記事すべて（1/5〜12/8、8月の掲載なし）。
 - [Microsoft Azure Blog発表一覧](https://azure.microsoft.com/en-us/blog/content-type/announcements/) と[次頁](https://azure.microsoft.com/en-us/blog/content-type/announcements/page/2/) および[Foundry製品記事一覧](https://azure.microsoft.com/en-us/blog/product/microsoft-foundry/page/3/) から、Azure・Foundry・セキュリティ・費用・運用など33記事を追加。
 - [Investor Relations](https://www.microsoft.com/en-us/investor/) の2026年発表の四半期決算4件と主要配当発表2件、セキュリティ報告およびPQC移行方針の2件を追加（計8件）。
 
-計89行、89個の異なる直接出典URL。月ごとの表は記事・資料を単位としており、同一イベントを詳述する複数記事も別行とする（例：Ignite、Build、Copilot harness）。日付は原則公式の掲載日で、一覧と本文に差があれば本文を優先。各リンクの解決および一覧の日付・概要を確認し、主要な決算・提携・製品発表を照合。全記事の全文精読、全地域のニュース、全製品別ブログ、Azure Updates、個別セキュリティ更新、全IR提出書類の網羅を主張しない。追加・更新後の公開情報は未収録の可能性がある。企業による発表・評価と独立検証を区別し、公開時点でのGA・プレビュー・計画を混同しない。要約は独自の日本語記述。
+12/25版は計89行。12/31に本社ブログ、Azure発表、Foundry製品一覧、[Foundry技術ブログ](https://devblogs.microsoft.com/foundry/)、[Security Blog](https://www.microsoft.com/en-us/security/blog/)、[Microsoft AI](https://microsoft.ai/news/)、[Microsoft Source](https://news.microsoft.com/source/view-all/) とIRを再確認。12月の主要未収録資料19件を追加し、計108行・108個の異なる直接出典URL。本社ブログ年次一覧の最新12/8、Azure発表一覧の最新12/21、IRの配当発表12/2は変わらず。追加は選定した公開資料に限る。CEO個人ブログの論考は日本語版公式掲載が日本索引にあるため、本社索引に別行を追加しない。月ごとの表は記事・資料を単位としており、同一イベントを詳述する複数記事も別行とする（例：Ignite、Build、Copilot harness）。日付は原則公式の掲載日で、一覧と本文に差があれば本文を優先。各リンクの解決および一覧の日付・概要を確認し、主要な決算・提携・製品発表を照合。全記事の全文精読、全地域のニュース、全製品別ブログ、Azure Updates、個別セキュリティ更新、全IR提出書類の網羅を主張しない。追加・更新後の公開情報は未収録の可能性がある。企業による発表・評価と独立検証を区別し、公開時点でのGA・プレビュー・計画を混同しない。要約は独自の日本語記述。
 
-## 12月 (4件)
+## 12月 (23件)
 
 | 日付 | 発表主体 | 分類 | 発表・内容 | 出典 |
 |---|---|---|---|---|
+| 2026-12-30 | Microsoft本社 | AI・モデル | MAIの年間振り返りとしてコード、セキュリティ、音声、画像モデルの費用対性能と採用状況を公表。数値は同社報告。 | [公式](https://microsoft.ai/news/mai-2026-year-in-review/) |
+| 2026-12-30 | Microsoft本社 | セキュリティ | 直近の脅威情報をPerceptionとDefenderによる影響調査・修復・権限管理につなげる防御ガイダンスを公表。 | [公式](https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/) |
+| 2026-12-28 | Microsoft本社 | AI・開発研究 | 67件のマージ済みPRで通常レビュー78/132（59.1%）、意図的な不要指摘27/73（37.0%）への編集報告・約束を観測。別の11コードベース比較では固定版より更新レビュアーのAI評価が+0.163点。限定的な同社実験。 | [公式](https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop/) |
+| 2026-12-23 | Microsoft本社 | セキュリティ・調査 | AIを用いた攻撃活動の観測事例から、エージェントの信頼性、目的とのずれ、運用コストと防御上の留意点を整理。 | [公式](https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/) |
 | 2026-12-21 | Microsoft本社 | AI・モデル | GPT-Adaを選ばれた顧客にプライベートプレビューとして提供。 | [公式](https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/) |
-| 2026-12-18 | Microsoft本社 | セキュリティ・PQC | AIによる暗号研究加速を受け、耐量子暗号への移行計画を前倒しする方針。 | [公式](https://news.microsoft.com/microsoft-responds/2026/12/18/microsoft-responds-to-ai-advances-with-an-accelerated-post-quantum-cryptography-timeline) |
+| 2026-12-21 | Microsoft本社 | セキュリティ・製品 | AIを用いた攻撃への防御に向け、Webアプリの検証・脅威調査・修復を支援するPerceptionのプレイブック等を12/22からプレビュー拡張すると発表。 | [公式](https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/) |
+| 2026-12-18 | Microsoft本社 | セキュリティ・PQC | 重要製品・サービスのPQCを含む暗号移行目標を2029年から2027年末に前倒しする方針。完了実績ではない。 | [公式](https://news.microsoft.com/microsoft-responds/2026/12/18/microsoft-responds-to-ai-advances-with-an-accelerated-post-quantum-cryptography-timeline) |
+| 2026-12-18 | Microsoft本社 | AI・ガバナンス | FoundryのプロジェクトAPIに対してプレビュー機能呼び出しを管理者が一括ブロックできる制御を説明。対象外APIもある。 | [公式](https://devblogs.microsoft.com/foundry/disable-preview-features-on-the-foundry-project-api/) |
+| 2026-12-17 | Microsoft本社 | AI基盤・提携 | NVIDIAと協働するAzureのラック規模GPUネットワークやFairwaterデータセンター設計を紹介。 | [公式](https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/) |
+| 2026-12-15 | Microsoft本社 | AI・開発 | Foundryのprompt agent定義のGit管理と、CI/CDによる配備、バージョン試験・昇格の構成を紹介。 | [公式](https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/) |
+| 2026-12-14 | Microsoft本社 | AI・費用 | Ignite発表のFinOps機能と、委託調査の仮想企業モデルでのクラウド基盤支出22%、AI支出20%減を紹介。一般顧客の実測ではない。 | [公式](https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/) |
+| 2026-12-14 | Microsoft本社 | AI・開発 | GitHub CopilotアプリのFoundryプラグインを一般提供。構築・試験・配備を支援し、Copilot harnessのprompt agent連携自体はプレビュー。 | [公式](https://devblogs.microsoft.com/foundry/plugin-for-microsoft-foundry-is-now-generally-available-in-the-github-copilot-app/) |
+| 2026-12-14 | Microsoft本社 | セキュリティ・供給網 | Foundry Local、ONNX Runtime等の調査・再公開を公表。12/17更新で6リポジトリ再公開、正規ブランチ・リリースに不正変更の証拠なし。未承認nightly4件は交換を案内。 | [公式](https://devblogs.microsoft.com/foundry/foundry-local-repository-update/) |
+| 2026-12-14 | Microsoft本社 | AI・医療 | 医療特化MAI TranscribeをDragon Copilotの患者との会話に11月展開したと公表。月間1,000万超の会話は同社報告。 | [公式](https://microsoft.ai/news/mai-transcribe-in-dragon-copilot/) |
+| 2026-12-11 | Microsoft本社 | AI・文書 | Document IntelligenceとContent Understandingを統合する製品体験を説明。データゾーン処理は一般提供、統合prebuiltとCLIはプレビュー。 | [公式](https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/) |
+| 2026-12-11 | Microsoft本社 | セキュリティ | AIを用いた侵入への防御として、パッチ適用、公開資産保護、ID管理、侵害後の封じ込めを組み合わせる対策を案内。 | [公式](https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/) |
+| 2026-12-11 | Microsoft本社 | AI・展望 | 幹部が2027年に向けたAIの信頼、仕事、研究、健康、セキュリティ等の論点を解説。将来見通しである。 | [公式](https://news.microsoft.com/source/features/innovation/7-big-questions-for-2027/) |
 | 2026-12-08 | Microsoft本社 | AI安全 | AI悪用防止、人の管理とセキュリティ対策を強化する必要性を提唱。 | [公式](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/) |
+| 2026-12-08 | Microsoft本社 | AI・開発 | OpenCodeやPi等をFoundry hosted agentで動かし、個別セッション隔離とEntra IDでモデルに接続する技術例を公開。 | [公式](https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/) |
+| 2026-12-07 | Microsoft本社 | AI・クラウド | 自社管理AKS上にFoundryのhosted agentを配備する方式をパブリックプレビューとして紹介。計算基盤・ネットワークは利用者管理。 | [公式](https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/) |
+| 2026-12-03 | Microsoft本社 | セキュリティ・製品 | Defender・Intune・EntraのAIエージェント統制等の12月機能を整理。対応ローカルエージェントのWindows保護は一般提供、Intuneの非承認エージェントに対する準拠制御はパブリックプレビュー。 | [公式](https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/) |
+| 2026-12-03 | Microsoft本社 | AI・モデル | MAI Transcribe 2.5を発表。65言語、1時間音声当たり0.10ドル、1時間の音声を6秒未満で処理するとの同社説明。 | [公式](https://microsoft.ai/news/mai-transcribe-2-5/) |
 | 2026-12-02 | Microsoft本社 | IR・配当 | 四半期配当1株0.98ドルを決議。支払いは2027年3月予定。 | [公式](https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/) |
 
 ## 11月 (8件)

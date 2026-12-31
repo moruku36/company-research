@@ -2,9 +2,13 @@
 
 [日本語](README.ja.md) | [Company research](../README.md)
 
-**Public-source review: 25 December 2026 (JST).** [2026 chronology (165 entries, Japanese)](2026-timeline.md)
+**Public-source review: 31 December 2026 (JST).** [2026 chronology (181 entries, Japanese)](2026-timeline.md)
 
-## 25 December update
+## 31 December update
+
+The chronology adds 16 selected December publications (47 December entries) and refines seven existing entries. NRI Secure's [CODE BLUE report](https://www.nri-secure.co.jp/blog/code-blue-2026-agentic-soc) describes a limited internal SOC comparison: 40% less handling time and 84% agreement between AI-only and human severity judgments for prepared alert categories, with final human review in production. This is not an independently verified customer outcome. Five December 4 annual-report corrections change the disclosure of EY-network audit and non-audit fees, not the income statement in these reports. See the [December review](../sources/2026-12-official-update.md).
+
+## 25 December update (previous)
 
 The chronology adds six public-source rows dated 24–25 December, including the [English Claude reseller announcement](https://www.nri.com/en/news/info/20261224_1.html) (the same event as the 15 December Japanese announcement), [asset management annual publication](https://www.nri.com/en/knowledge/publication/jamb_2026/01.html), and [autonomous mobility trial review](https://www.nri.com/jp/media/journal/20261225.html). No new NRI Secure news/blog entries dated 24–25 December were found in the sources checked.
 
@@ -43,6 +47,6 @@ Conceptual summary based on announcements; not a claim that products are integra
 
 [Management](../01-management) · [Financial markets](../02-financial-market) · [AI/AX](../03-ai-ax) · [Governance](../04-governance) · [Competition](../05-competition) · [External views](../06-external-view) · [People](../07-people-work) · [Synthesis](../08-synthesis)
 
-[Historical Japanese analysis and operational instructions](2026-analysis-archive.ja.md) · [November review](../sources/2026-11-official-update.md) · [NRI Secure backfill](../sources/nri-secure-2026-backfill.md) · [Primary sources](../sources/official-sources.md) · [Monthly source monitor](../sources/latest-source-monitor.md).
+[Historical Japanese analysis and operational instructions](2026-analysis-archive.ja.md) · [December review](../sources/2026-12-official-update.md) · [November review](../sources/2026-11-official-update.md) · [NRI Secure backfill](../sources/nri-secure-2026-backfill.md) · [Primary sources](../sources/official-sources.md) · [Monthly source monitor](../sources/latest-source-monitor.md).
 
 The existing chapters remain dated snapshots; the public-source monitor runs on the first day of each month at 09:15 JST. This is independent research using public information, not an official statement of either company.
