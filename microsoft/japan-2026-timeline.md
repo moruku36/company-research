@@ -2,21 +2,23 @@
 
 [企業研究トップ](../README.ja.md) | [Microsoft概要](README.ja.md) | [本社発表索引](2026-timeline.md)
 
-**確認日：2026-12-25（JST）**。対象期間は2026-01-01〜12-25。公式の[Source Asia — Japan News Center執筆者別一覧](https://news.microsoft.com/source/asia/author/japan-news-center/?lang=ja) を最新状態（全期間101記事、1〜9ページ）から順に確認し、2026年分の1〜6ページ、計66記事を収録。6ページ後半は2025年のため除外。全66記事の直接リンクを取得し、重複URLはない。
+**確認日：2026-12-31（JST）**。対象期間は2026-01-01〜12-31。公式の[Source Asia — Japan News Center執筆者別一覧](https://news.microsoft.com/source/asia/author/japan-news-center/?lang=ja) を最新状態（全期間101記事、1〜9ページ）から順に確認し、2026年分の1〜6ページ、計66記事を収録。6ページ後半は2025年のため除外。全66記事の直接リンクを取得し、重複URLはない。
 
 日付は日本語版の掲載日を用い、米国本社での原発表日とは異なる場合がある。発表主体は国内案件・日本語掲載の本社案件を便宜的に区別した。要旨は公式ページの見出し・本文から短く独自に整理したもので、全本文を精読したものではない。同一イベントに関する複数記事は別記事として収録し、本社索引と重複する場合もある。公式ブログ、Azure更新情報、IR、顧客事例、セミナー等の全公開情報を網羅する保証ではない。会社の調査・計画・性能主張・実績・提供開始を区別する。
+
+12/31に執筆者一覧の全期間101件と最新12/21を再確認。12/26〜12/31付の記事追加は確認できず、66行を保持。12月7件の本文を点検し、本社記事の日本語掲載と国内発表を区別した。
 
 ## 12月 (7件)
 
 | 日付 | 発表主体 | 分類 | 発表・内容 | 出典 |
 |---|---|---|---|---|
-| 2026-12-21 | Microsoft本社（日本語） | セキュリティ | CEOがAI時代に変わる攻防の非対称性と防御の考え方を論じる。 | [公式](https://news.microsoft.com/source/asia/features/the-asymmetry-of-fire-and-new-physics-of-cyber/?lang=ja) |
-| 2026-12-21 | Microsoft本社（日本語） | 暗号 | より強い暗号方式への移行に向けた取り組みを説明。 | [公式](https://news.microsoft.com/source/asia/features/ccelerating-the-transition-to-stronger-cryptography/?lang=ja) |
-| 2026-12-18 | Microsoft本社（日本語） | AI研究 | 知能をめぐる二つの技術的フロンティアについて論じる。 | [公式](https://news.microsoft.com/source/asia/features/the-two-frontiers-of-intelligence/?lang=ja) |
-| 2026-12-18 | Microsoft本社（日本語） | AI安全 | 高性能モデル自体が内部脅威になりうるリスクを考察。 | [公式](https://news.microsoft.com/source/asia/features/models-as-insider-risks-in-the-super-intelligence-era/?lang=ja) |
-| 2026-12-17 | Microsoft本社（日本語） | AI安全 | AIで人を守るための迅速な対策と責任を論じる。 | [公式](https://news.microsoft.com/source/asia/features/ai-safety-cant-wait/?lang=ja) |
-| 2026-12-15 | Microsoft本社（日本語） | 展望 | 2027年に向けた技術と社会の七つの論点を紹介。 | [公式](https://news.microsoft.com/source/asia/features/innovation-7-big-questions-for-2027/?lang=ja) |
-| 2026-12-10 | 日本マイクロソフト（国内関連） | セキュリティ | 電話相談窓口と無償評価サービスを案内。 | [公式](https://news.microsoft.com/source/asia/features/security-assessment-support-japan/?lang=ja) |
+| 2026-12-21 | Microsoft本社（日本語） | セキュリティ | 米国12/20発表の日本語掲載。AI時代の攻防の非対称性と構造的な防御、検証可能な設計を論じる。対策の効果実測ではない。 | [公式](https://news.microsoft.com/source/asia/features/the-asymmetry-of-fire-and-new-physics-of-cyber/?lang=ja) |
+| 2026-12-21 | Microsoft本社（日本語） | 暗号 | 米国12/18発表の抄訳。重要製品・サービスの耐量子暗号等への移行目標を2029年から2027年末へ前倒しすると表明。完了実績ではない。 | [公式](https://news.microsoft.com/source/asia/features/ccelerating-the-transition-to-stronger-cryptography/?lang=ja) |
+| 2026-12-18 | Microsoft本社（日本語） | AI研究 | 米国12/6発表の日本語掲載。性能の向上と費用・実際の成果という観点を論じる。 | [公式](https://news.microsoft.com/source/asia/features/the-two-frontiers-of-intelligence/?lang=ja) |
+| 2026-12-18 | Microsoft本社（日本語） | AI安全 | 米国10/10発表の日本語掲載。モデル自体が内部脅威となりうるリスクと、外部の権限・封じ込めによる制御を考察。 | [公式](https://news.microsoft.com/source/asia/features/models-as-insider-risks-in-the-super-intelligence-era/?lang=ja) |
+| 2026-12-17 | Microsoft本社（日本語） | AI安全 | 米国12/8発表の日本語掲載。安全対策の提案と2027年上期の米国立法を求める見解。成立した法律ではない。 | [公式](https://news.microsoft.com/source/asia/features/ai-safety-cant-wait/?lang=ja) |
+| 2026-12-15 | Microsoft本社（日本語） | 展望 | 米国12/11発表の日本語掲載。2027年のエージェント・業務・研究・開発・医療・安全等の論点を紹介。実績の予測ではない。 | [公式](https://news.microsoft.com/source/asia/features/innovation-7-big-questions-for-2027/?lang=ja) |
+| 2026-12-10 | 日本マイクロソフト（国内関連） | セキュリティ | 法人向け相談窓口を開設、2027年6月30日まで無償評価を案内。メール・ID・端末等を対象に現状や優先対策を報告。発生中のインシデント対応は対象外。 | [公式](https://news.microsoft.com/source/asia/features/security-assessment-support-japan/?lang=ja) |
 
 ## 11月 (9件)
 
