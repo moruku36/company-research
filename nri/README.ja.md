@@ -2,9 +2,13 @@
 
 [English](README.md) | [企業研究トップ](../README.ja.md)
 
-**公開情報確認基準日：2026-12-25（JST）**　[2026年の公開情報索引：165行](2026-timeline.md)
+**公開情報確認基準日：2026-12-31（JST）**　[2026年の公開情報索引：181行](2026-timeline.md)
 
-## 12月25日更新
+## 12月31日更新
+
+公開解説16行を追加し、既存7行を精査（12月47行）。[CODE BLUE報告](https://www.nri-secure.co.jp/blog/code-blue-2026-agentic-soc)でAgenticBlueの限定対象アラートに対する社内計測（対応時間40%減、AI単独重要度判定と人の一致84%、本番では人の最終確認）を確認。顧客成果や全SOCへの一般化は未確認。12/4の有報訂正5本はEYネットワークに対する監査・非監査報酬の開示を訂正したもの。詳細は[12月公式資料差分](../sources/2026-12-official-update.md)。
+
+## 12月25日更新（履歴）
 
 [自動運転の実証レビュー](https://www.nri.com/jp/media/journal/20261225.html)・[金融市場の解説](https://www.nri.com/jp/media/column/financial_business_trends/20261225.html)等を索引に追加。12/24の[Claude英語発表](https://www.nri.com/en/news/info/20261224_1.html)は12/15の既存発表と同一事象。[資産運用年次資料](https://www.nri.com/en/knowledge/publication/jamb_2026/01.html)はAI統制も扱う。NRIセキュアのニュース・ブログでは12/24〜25掲載の新規項目を今回の確認範囲では確認できなかった。
 
@@ -55,6 +59,6 @@ flowchart LR
 | 競合・評価 | [05 競合](../05-competition)・[06 外部評価](../06-external-view) |
 | 人材・結論 | [07 人材](../07-people-work)・[08 総合評価](../08-synthesis) |
 
-[旧README（2026-09〜11の分析履歴・設定手順）](2026-analysis-archive.ja.md)・[11月公式資料差分](../sources/2026-11-official-update.md)・[NRIセキュア遡及記録](../sources/nri-secure-2026-backfill.md)・[一次資料一覧](../sources/official-sources.md)・[月次監視](../sources/latest-source-monitor.md)。
+[旧README（2026-09〜11の分析履歴・設定手順）](2026-analysis-archive.ja.md)・[12月公式資料差分](../sources/2026-12-official-update.md)・[11月公式資料差分](../sources/2026-11-official-update.md)・[NRIセキュア遡及記録](../sources/nri-secure-2026-backfill.md)・[一次資料一覧](../sources/official-sources.md)・[月次監視](../sources/latest-source-monitor.md)。
 
 既存の分析章は基準日付きの記録。毎月1日09:15 JSTの公開情報監視を維持し、新資料は出典と時点を確認して反映する。公開一次情報のみ使用する個人研究であり、各社の公式資料・公式見解ではない。未公表の経営・社内・顧客・個人情報は取り扱わない。
