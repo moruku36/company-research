@@ -2,9 +2,9 @@
 
 [English](README.md) | [企業研究トップ](../README.ja.md)
 
-**公開情報の確認基準日：2026-12-25 JST**
+**公開情報の確認基準日：2026-12-31 JST**
 
-- [Microsoft本社の月別索引：89件](2026-timeline.md)：公式本社ブログ、決算、主要製品・技術の補足資料。
+- [Microsoft本社の月別索引：108件](2026-timeline.md)：公式本社ブログ、決算、主要製品・技術の補足資料。
 - [日本法人・日本語発表の月別索引：66件](japan-2026-timeline.md)：日本市場の発表と本社発表の日本語掲載を区別。再掲載日は本社の発表日と一致しない場合がある。
 
 ## 2026年の見取り図
@@ -29,6 +29,11 @@ flowchart LR
 | ソブリン・セキュリティ | 切断環境向けSovereign Cloud対応とAIエージェント内在リスク対策を紹介。 | [クラウド](https://blogs.microsoft.com/blog/2026/02/24/microsoft-sovereign-cloud-adds-governance-productivity-and-support-for-large-ai-models-securely-running-even-when-completely-disconnected/)・[エージェント防御](https://blogs.microsoft.com/blog/2026/10/19/securing-the-agentic-insider/) |
 | 日本市場 | 2026〜29年に国内AIインフラ・安全保障・人材へ100億ドル（約1.6兆円）を投じる計画、国内GPU活用の共同検討、顧客導入・官民連携。投資額と実行済み支出は別。 | [国内投資計画](https://news.microsoft.com/source/asia/features/microsoft-commitment-to-japan10-billion-investment-in-ai-infrastructure-cybersecurity-and-workforce-in-japan/?lang=ja)・[SoftBankとの共同検討](https://www.softbank.jp/corp/news/press/sbkk/2026/20260403_01/)・[警察庁との協定](https://news.microsoft.com/source/asia/features/microsoft-japan-national-police-agency-cybersecurity-agreement/?lang=ja) |
 | 経営・財務 | 決算はMicrosoft Corporationの会計年度ベースで、暦年発表日で索引化する。日本法人の単独業績と混同しない。 | [投資家情報](https://www.microsoft.com/en-us/investor/) |
+
+## 12月末の追補
+- [PQC移行](https://news.microsoft.com/microsoft-responds/2026/12/18/microsoft-responds-to-ai-advances-with-an-accelerated-post-quantum-cryptography-timeline)：重要な製品・サービスの移行目標を2029年から2027年末に前倒し。完了実績ではない。
+- [エージェントのコードレビュー研究](https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop/)：67件のマージ済みPRで通常指摘の59.1%、意図的に不要な指摘の37.0%に編集報告または約束があった。限定的な同社実験で、独立した製品全体の効果測定ではない。
+- [日本法人の相談・無償評価窓口](https://news.microsoft.com/source/asia/features/security-assessment-support-japan/?lang=ja)：国内企業向け。12月日本語掲載7件（うち本社記事6件）を保持して本文を精査。
 
 ## 今後の観測点（分析仮説）
 - AIインフラ投資、計算資源の利用効率、クラウド粗利の関係。
