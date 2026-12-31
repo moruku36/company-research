@@ -6,7 +6,7 @@
 
 | 企業 | 研究入口 | 最新の記録 |
 |---|---|---|
-| 野村総合研究所（NRI）・NRIセキュア | [NRI研究](nri/README.ja.md) | [2026年の公開情報索引](nri/2026-timeline.md)（12/25時点）・[月次監視](sources/latest-source-monitor.md) |
+| 野村総合研究所（NRI）・NRIセキュア | [NRI研究](nri/README.ja.md) | [2026年の公開情報索引](nri/2026-timeline.md)（12/31時点）・[月次監視](sources/latest-source-monitor.md) |
 | Sakana AI | [Sakana AI研究](sakana-ai/README.md) | [2026年の公開情報索引](sakana-ai/2026-timeline.md)（12/25時点） |
 | ソフトバンク株式会社・ソフトバンクグループ株式会社 | [SoftBank研究](softbank/README.ja.md) | [事業会社索引](softbank/2026-timeline.md)・[投資持株会社索引](softbank/group-2026-timeline.md)（12/25時点） |
 | Microsoft Corporation・日本マイクロソフト | [Microsoft研究](microsoft/README.ja.md) | [本社索引](microsoft/2026-timeline.md)・[日本法人・日本語発表索引](microsoft/japan-2026-timeline.md)（12/25時点） |
