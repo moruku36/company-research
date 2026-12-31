@@ -6,7 +6,7 @@ Independent research on companies, strategy, AI products and implementation, gov
 
 | Company | Research | Latest evidence |
 |---|---|---|
-| Nomura Research Institute (NRI) & NRI Secure | [NRI overview](nri/README.md) · [日本語](nri/README.ja.md) | [2026 chronology](nri/2026-timeline.md), as of Dec 25 · [Monthly monitor](sources/latest-source-monitor.md) |
+| Nomura Research Institute (NRI) & NRI Secure | [NRI overview](nri/README.md) · [日本語](nri/README.ja.md) | [2026 chronology](nri/2026-timeline.md), as of Dec 31 · [Monthly monitor](sources/latest-source-monitor.md) |
 | Sakana AI | [Sakana AI overview](sakana-ai/README.en.md) · [日本語](sakana-ai/README.md) | [2026 chronology](sakana-ai/2026-timeline.md), as of Dec 25 |
 | SoftBank Corp. & SoftBank Group Corp. | [SoftBank overview](softbank/README.md) · [日本語](softbank/README.ja.md) | [Operating company](softbank/2026-timeline.md) · [Investment group](softbank/group-2026-timeline.md), as of Dec 25 |
 | Microsoft Corporation & Microsoft Japan | [Microsoft overview](microsoft/README.md) · [日本語](microsoft/README.ja.md) | [Global](microsoft/2026-timeline.md) · [Japan / Japanese publications](microsoft/japan-2026-timeline.md), as of Dec 25 |
