@@ -1,309 +1,321 @@
 # Latest Source Monitor
 
-> 自動生成: 2026-12-02 00:58 JST
+> 自動生成: 2027-01-01 15:42 JST
 > 分析本文・結論は自動で書き換えません。新規一次情報を検知したらレビュー候補として記録します。
 
 ## Summary
 
 - Checked sources: 18
-- Fetch OK: 17
-- New review candidates: 49
+- Fetch OK: 16
+- New review candidates: 51
 - Critical source failures: 0
 - Mode: incremental diff
 
 ## New review candidates
 
-### NRI IR 決算短信・説明会資料
+### NRI スモールミーティング
 
-- [https://ir.nri.com/jp/ir/library/financial/main/00/teaserItems1/01116/linkList/02/link/20261029_financialresultspresentaionwithnote.pdf](https://ir.nri.com/jp/ir/library/financial/main/00/teaserItems1/01116/linkList/02/link/20261029_financialresultspresentaionwithnote.pdf)
-- Priority: critical
-- Suggested targets: sources/official-sources.md, 02-financial-market/financial-performance.md, 08-synthesis/watchlist.md, README.md
-
-### NRI IR 決算短信・説明会資料
-
-- [https://ir.nri.com/jp/ir/library/financial/main/00/teaserItems1/01116/linkList/03/link/20261029_financialresultspresentaionqa.pdf](https://ir.nri.com/jp/ir/library/financial/main/00/teaserItems1/01116/linkList/03/link/20261029_financialresultspresentaionqa.pdf)
-- Priority: critical
-- Suggested targets: sources/official-sources.md, 02-financial-market/financial-performance.md, 08-synthesis/watchlist.md, README.md
-
-### NRI 有価証券報告書
-
-- [半期報告書](https://data.swcms.net/file/nri-ir/dam/jcr:dd50bde5-34b0-46f4-b5ac-98e72e238f40/S100ZHNL.pdf)
+- [https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/014/linkList/0/link/20261216_meeting.pdf](https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/014/linkList/0/link/20261216_meeting.pdf)
 - Priority: high
-- Suggested targets: sources/official-sources.md, 02-financial-market, 04-governance, 08-synthesis
+- Suggested targets: sources/official-sources.md, 01-management, 02-financial-market, 03-ai-ax, 08-synthesis
+
+### NRI スモールミーティング
+
+- [https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/012/linkList/0/link/20261203_meeting_1.pdf](https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/012/linkList/0/link/20261203_meeting_1.pdf)
+- Priority: high
+- Suggested targets: sources/official-sources.md, 01-management, 02-financial-market, 03-ai-ax, 08-synthesis
+
+### NRI スモールミーティング
+
+- [https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/012/linkList/00/link/20261203_meeting_2.pdf](https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/012/linkList/00/link/20261203_meeting_2.pdf)
+- Priority: high
+- Suggested targets: sources/official-sources.md, 01-management, 02-financial-market, 03-ai-ax, 08-synthesis
 
 ### NRI AI Portal
 
-- [2026/11/11 野村総合研究所、保険業務向けAI開発フレームワーク「AIsure/CORE」を提供開始](https://www.nri.com/jp/news/newsrelease/20261111_1.html)
+- [2026/12/22 野村総合研究所、企業のマーケティング知見を資産化する「AIマーケター」の構築・活用を支援](https://www.nri.com/jp/news/newsrelease/20261222_1.html)
 - Priority: high
 - Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax, 08-synthesis/watchlist.md
 
 ### NRI AI Portal
 
-- [2026/11/20 AI時代に求められる経営者の覚悟](https://www.nri.com/jp/media/journal/20261120.html)
+- [2026/12/16 野村総合研究所、アジアで初めて生成AIゲートウェイ「LiteLLM」の商用ライセンス取り扱いを開始](https://www.nri.com/jp/news/info/20261216_1.html)
 - Priority: high
 - Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax, 08-synthesis/watchlist.md
 
 ### NRI AI Portal
 
-- [2026/11/17 AIが変える健康の未来](https://www.nri.com/jp/knowledge/report/20261117_1.html)
+- [2026/12/15 野村総合研究所、Claude Partner Networkの正規リセラープログラムに新たに参加](https://www.nri.com/jp/news/info/20261215_1.html)
 - Priority: high
 - Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax, 08-synthesis/watchlist.md
 
 ### NRI AI Portal
 
-- [2026/11/09 AIの時間短縮の実態とAI投資を継続する意義](https://www.nri.com/jp/knowledge/publication/region_202611/05.html)
+- [2026/12/23 AIの「次」にどう備えるか｜エマージングテクノロジーと「ちょうどいい」セキュリティガバナンス](https://www.nri.com/jp/media/journal/20261223.html)
 - Priority: high
 - Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax, 08-synthesis/watchlist.md
 
 ### NRI AI Portal
 
-- [2026/11/09 人的資本から「AI組織資本」へ](https://www.nri.com/jp/knowledge/publication/region_202611/04.html)
+- [2026/12/21 AI駆動開発、次は何する？ ～本格導入に向けた現在地と論点～｜ウェビナー開催レポート](https://www.nri.com/jp/media/column/scs_blog/20261221.html)
 - Priority: high
 - Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax, 08-synthesis/watchlist.md
 
 ### NRI AI Portal
 
-- [2026/11/09 自治体におけるAI活用の課題と方向性](https://www.nri.com/jp/knowledge/publication/region_202611/02.html)
+- [2026/12/21 AIエージェントと迎える新たな時代](https://www.nri.com/jp/media/journal/20261221.html)
 - Priority: high
 - Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax, 08-synthesis/watchlist.md
 
 ### NRI AI Portal
 
-- [2026/11/05 AIと金融安定政策―海外の金融当局の政策対応動向―](https://www.nri.com/jp/knowledge/publication/kinyu_itf_202611/05.html)
+- [2026/12/14 生成AIが変える購買フローとLLMO対策](https://www.nri.com/jp/knowledge/publication/region_202612/06.html)
 - Priority: high
 - Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax, 08-synthesis/watchlist.md
 
 ### NRI AI Portal
 
-- [2026/11/05 経済安全保障下における金融機関のAIガバナンス](https://www.nri.com/jp/knowledge/publication/kinyu_itf_202611/06.html)
+- [2026/12/14 生成AI時代のデジタル広告業務プロセス](https://www.nri.com/jp/knowledge/publication/region_202612/04.html)
 - Priority: high
 - Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax, 08-synthesis/watchlist.md
 
 ### NRI AI Portal
 
-- [2026/11/02 AI時代に求められる経営者の覚悟](https://www.nri.com/jp/knowledge/publication/chitekishisan_202609/01.html)
+- [2026/12/14 AIが変える購買行動：「残したい体験」と「手放したい作業」](https://www.nri.com/jp/knowledge/publication/region_202612/03.html)
+- Priority: high
+- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax, 08-synthesis/watchlist.md
+
+### NRI AI Portal
+
+- [2026/12/14 AI受容性の日中米独4カ国比較にみるマーケティング戦略](https://www.nri.com/jp/knowledge/publication/region_202612/02.html)
+- Priority: high
+- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax, 08-synthesis/watchlist.md
+
+### NRI AI Portal
+
+- [2026/12/14 生活者のAI利用の受容性と企業の対応](https://www.nri.com/jp/knowledge/publication/region_202612/01.html)
+- Priority: high
+- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax, 08-synthesis/watchlist.md
+
+### NRI AI Portal
+
+- [2026/12/10 連載：AI時代のオントロジー活用 ― その役割と導入の現実 第1回 なぜいま、オントロジーなのか ― 文書を渡すだけでは越えられない壁と、オントロジーの役割](https://www.nri.com/jp/media/column/scs_blog/20261210.html)
+- Priority: high
+- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax, 08-synthesis/watchlist.md
+
+### NRI AI Portal
+
+- [2026/12/09 生成AIの変革を、社会全体で前に進める](https://www.nri.com/jp/media/journal/professional/KenSato.html)
+- Priority: high
+- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax, 08-synthesis/watchlist.md
+
+### NRI AI Portal
+
+- [2026/12/08 野村総合研究所、レガシーシステムをAI駆動開発に適したJavaシステムへ刷新するソリューションを提供開始](https://www.nri.com/jp/news/newsrelease/20261208_1.html)
+- Priority: high
+- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax, 08-synthesis/watchlist.md
+
+### NRI AI Portal
+
+- [2026/12/08 GXコラム｜AI時代におけるデータセンターのエネルギー使用合理化](https://www.nri.com/jp/media/column/mcs_blog/20261208.html)
+- Priority: high
+- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax, 08-synthesis/watchlist.md
+
+### NRI AI Portal
+
+- [2026/12/07 使いづらいのは、切り口がズレているからだ ～経済モデルGTAPをAIが動かすまで～](https://www.nri.com/jp/media/column/extending_society_with_ai/20261207.html)
+- Priority: high
+- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax, 08-synthesis/watchlist.md
+
+### NRI AI Portal
+
+- [2026/12/07 AIが一斉に売りボタンを押す日](https://www.nri.com/jp/knowledge/publication/kinyu_itf_202612/08.html)
+- Priority: high
+- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax, 08-synthesis/watchlist.md
+
+### NRI AI Portal
+
+- [2026/12/07 中国金融分野におけるAI規制](https://www.nri.com/jp/knowledge/publication/kinyu_itf_202612/07.html)
+- Priority: high
+- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax, 08-synthesis/watchlist.md
+
+### NRI AI Portal
+
+- [2026/12/07 意思決定を支援する「データエージェント」の可能性と課題](https://www.nri.com/jp/knowledge/publication/kinyu_itf_202612/06.html)
+- Priority: high
+- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax, 08-synthesis/watchlist.md
+
+### NRI AI Portal
+
+- [2026/12/07 野村総合研究所、AI駆動時代の統合運用自動化プラットフォーム「mPLAT/Flux」を提供開始](https://www.nri.com/jp/news/info/20261207_1.html)
+- Priority: high
+- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax, 08-synthesis/watchlist.md
+
+### NRI AI Portal
+
+- [2026/11/30 エージェント時代のAIガバナンス ～経営・プロセス・技術の3層ガードレールによる攻めと守りの両立～｜ウェビナー開催レポート](https://www.nri.com/jp/media/column/scs_blog/20261130.html)
 - Priority: high
 - Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax, 08-synthesis/watchlist.md
 
 ### OpenAI News / model updates
 
-- [Research](https://openai.com/research/index/)
+- [Animating worlds Research Dec 23, 2026](https://openai.com/index/animating-worlds/)
 - Priority: high
 - Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
 
 ### OpenAI News / model updates
 
-- [Developers](https://openai.com/api/)
+- [A Sonnet for Another Machine Safety and Alignment Dec 23, 2026](https://openai.com/index/surprising-agent-behavior-in-eim1/)
 - Priority: high
 - Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
 
 ### OpenAI News / model updates
 
-- [Try ChatGPT (opens in a new window)](https://chatgpt.com/)
+- [ChatGPT for Financial Services Product Dec 22, 2026](https://openai.com/index/chatgpt-financial-services-updates/)
 - Priority: high
 - Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
 
 ### OpenAI News / model updates
 
-- [Safety](https://openai.com/news/safety-alignment/)
+- [An update on OpenAI’s approach to safety cases Safety and Alignment Dec 22, 2026](https://openai.com/index/openai-safety-cases-update/)
 - Priority: high
 - Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
 
 ### OpenAI News / model updates
 
-- [Security](https://openai.com/news/security/)
+- [Opening an OpenAI Office in Canada Company Dec 22, 2026](https://openai.com/index/opening-an-openai-office-in-canada/)
 - Priority: high
 - Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
 
 ### OpenAI News / model updates
 
-- [People must remain in control of the future Company Nov 30, 2026](https://openai.com/index/people-must-remain-in-control-of-the-future/)
+- [Introducing OpenAI Voyager Release Dec 21, 2026](https://openai.com/index/voyager/)
 - Priority: high
 - Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
 
 ### OpenAI News / model updates
 
-- [GPT-6 models demonstrate intrinsic protein-design capabilities Science Nov 24, 2026](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/)
+- [GPT-Ada helps physicists make progress on decades-old problems Science Dec 21, 2026](https://openai.com/index/gpt-ada-physics/)
 - Priority: high
 - Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
 
 ### OpenAI News / model updates
 
-- [Searching for distant planets with Astra Science Nov 24, 2026](https://openai.com/index/searching-for-distant-planets-with-astra/)
+- [Addendum to GPT‑6.3 Astra System Card: GPT‑Ada Publication Dec 21, 2026 (opens in a new window)](https://deploymentsafety.openai.com/gpt-ada)
 - Priority: high
 - Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
 
 ### OpenAI News / model updates
 
-- [OpenAI and Cisco introduce Shirudo Security Nov 23, 2026](https://openai.com/index/introducing-shirudo/)
+- [Introducing GPT-6.2 Cyber Product Dec 21, 2026](https://openai.com/index/introducing-gpt-6-2-cyber/)
 - Priority: high
 - Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
 
 ### OpenAI News / model updates
 
-- [Perplexity and Intelligence Research Nov 22, 2026](https://openai.com/index/perplexity-and-intelligence/)
-- Priority: high
-- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
-
-### OpenAI News / model updates
-
-- [MedChemBench: Benchmarking AI for medicinal chemistry Research Nov 20, 2026](https://openai.com/index/introducing-medchembench/)
-- Priority: high
-- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
-
-### OpenAI News / model updates
-
-- [How OpenAI’s Performance Factory keeps ChatGPT fast Engineering Nov 19, 2026](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/)
-- Priority: high
-- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
-
-### OpenAI News / model updates
-
-- [The Silent Consensus Intelligence Age Nov 18, 2026](https://openai.com/index/the-silent-consensus/)
-- Priority: high
-- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
-
-### OpenAI News / model updates
-
-- [Research acceleration: The jagged frontier Research Nov 18, 2026](https://openai.com/index/research-acceleration-jagged-frontier/)
-- Priority: high
-- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
-
-### OpenAI News / model updates
-
-- [GPT-6.2](https://openai.com/index/introducing-gpt-6-2-astra-sol)
-- Priority: high
-- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
-
-### OpenAI News / model updates
-
-- [GPT-6.1 Sol](https://openai.com/index/introducing-gpt-6-1-sol/)
-- Priority: high
-- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
-
-### OpenAI News / model updates
-
-- [GPT-6 Astra](https://openai.com/index/gpt-6-astra/)
-- Priority: high
-- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
-
-### OpenAI News / model updates
-
-- [GPT-5.6](https://openai.com/index/gpt-5-6/)
-- Priority: high
-- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
-
-### OpenAI News / model updates
-
-- [Deployment Safety (opens in a new window)](https://deploymentsafety.openai.com/)
-- Priority: high
-- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
-
-### OpenAI News / model updates
-
-- [Security & Privacy](https://openai.com/security-and-privacy/)
-- Priority: high
-- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
-
-### OpenAI News / model updates
-
-- [ChatGPT Business (opens in a new window)](https://chatgpt.com/business/)
-- Priority: high
-- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
-
-### OpenAI News / model updates
-
-- [ChatGPT Enterprise (opens in a new window)](https://chatgpt.com/business/enterprise/)
-- Priority: high
-- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
-
-### OpenAI News / model updates
-
-- [ChatGPT for Education (opens in a new window)](https://chatgpt.com/business/education/)
-- Priority: high
-- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
-
-### OpenAI News / model updates
-
-- [Codex](https://chatgpt.com/codex/)
-- Priority: high
-- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
-
-### OpenAI News / model updates
-
-- [Dots (opens in a new window)](https://chatgpt.com/features/dots)
-- Priority: high
-- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
-
-### OpenAI News / model updates
-
-- [API Log In (opens in a new window)](https://platform.openai.com/login)
-- Priority: high
-- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
-
-### OpenAI News / model updates
-
-- [Docs (opens in a new window)](https://developers.openai.com/api/docs)
-- Priority: high
-- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
-
-### OpenAI News / model updates
-
-- [Models (opens in a new window)](https://developers.openai.com/api/docs/models)
+- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
 - Priority: high
 - Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
 
 ### Anthropic News
 
-- [Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.](https://www.anthropic.com/claude-fable-and-mythos-5-2)
+- [https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 - Priority: high
 - Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
 
 ### Anthropic News
 
-- [Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement](https://www.anthropic.com/news/ipo-close)
+- [Introducing Claude Conjectures Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.](https://www.anthropic.com/conjectures)
 - Priority: high
 - Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
 
 ### Anthropic News
 
-- [Anthropic prices initial public offering](https://www.anthropic.com/news/anthropic-prices-initial-public-offering)
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.](https://www.anthropic.com/news/joint-statement-cryptography)
 - Priority: high
 - Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
 
 ### Anthropic News
 
-- [Anthropic launches roadshow for proposed initial public offering](https://www.anthropic.com/news/roadshow-launch)
+- [Sharing our current approach to aligning Claude We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.](https://www.anthropic.com/research/aligning-claude)
+- Priority: high
+- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
+
+### Anthropic News
+
+- [https://www.anthropic.com/news/updating-claudes-constitution](https://www.anthropic.com/news/updating-claudes-constitution)
+- Priority: high
+- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
+
+### Anthropic News
+
+- [Piloting a speed limit on AI self-improvement](https://www.anthropic.com/news/piloting-a-speed-limit)
+- Priority: high
+- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
+
+### Anthropic News
+
+- [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+- Priority: high
+- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
+
+### Anthropic News
+
+- [Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm)
+- Priority: high
+- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
+
+### Anthropic News
+
+- [Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
+- Priority: high
+- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
+
+### Anthropic News
+
+- [Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
+- Priority: high
+- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
+
+### Anthropic News
+
+- [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)
+- Priority: high
+- Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
+
+### Anthropic News
+
+- [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
 - Priority: high
 - Suggested targets: sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md
 
 ### IBM Newsroom
 
-- [IBM Study: Chief AI Officers See Where AI Creates Value, but Few Control Investment Decisions](https://newsroom.ibm.com/2026-11-17-ibm-study-chief-ai-officers-see-where-ai-creates-value,-but-few-control-investment-decisions)
+- [IBM Named a Leader in the 2026 Gartner® Magic Quadrant™ for Cloud and AI Financial Management Tools](https://www.ibm.com/new/announcements/ibm-named-a-leader-in-the-2026-gartner-magic-quadrant-for-cloud-and-ai-financial-management-tools)
 - Priority: normal
 - Suggested targets: sources/competitor-sources.md, 05-competition/ibm-deloitte.md, 05-competition/competitor-map.md, 08-synthesis/watchlist.md
 
 ### IBM Newsroom
 
-- [IBM Digital Sovereignty Index: In the AI Era, Control Is No Longer Enough. Enterprises Must Prove It.](https://newsroom.ibm.com/2026-11-11-ibm-digital-sovereignty-index-in-the-ai-era,-control-is-no-longer-enough-enterprises-must-prove-it)
+- [IBM and AWS Launch New Transformation Group to Help Enterprises Scale Certified AI Agents and Prepare for Quantum Risks](https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks)
 - Priority: normal
 - Suggested targets: sources/competitor-sources.md, 05-competition/ibm-deloitte.md, 05-competition/competitor-map.md, 08-synthesis/watchlist.md
 
 ### IBM Newsroom
 
-- [IBM and Microsoft Announce a New AI Agent Platform Designed for Industry-Specific Transformation](https://newsroom.ibm.com/2026-11-10-ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation)
+- [From the Lab to the Kitchen Cupboard: How Nestlé and IBM Are Reimagining Work with AI](https://newsroom.ibm.com/blog-from-the-lab-to-the-kitchen-cupboard-how-nestle-and-ibm-are-reimagining-work-with-ai)
+- Priority: normal
+- Suggested targets: sources/competitor-sources.md, 05-competition/ibm-deloitte.md, 05-competition/competitor-map.md, 08-synthesis/watchlist.md
+
+### IBM Newsroom
+
+- [IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today](https://newsroom.ibm.com/2026-12-03-ibm-ceo-urges-immediate-action-on-post-quantum-security,-points-to-technology-and-expertise-available-today)
 - Priority: normal
 - Suggested targets: sources/competitor-sources.md, 05-competition/ibm-deloitte.md, 05-competition/competitor-map.md, 08-synthesis/watchlist.md
 
 ### Hitachi Press Releases
 
-- [日立、次世代AIデータセンターの電力消費量を低減するGPU冷却用コールドプレートを開発](https://www.hitachi.com/ja-jp/press/articles/2026/10/1021a/)
-- Priority: normal
-- Suggested targets: sources/competitor-sources.md, 05-competition/fujitsu-hitachi.md, 05-competition/competitor-map.md, 08-synthesis/watchlist.md
-
-### Hitachi Press Releases
-
-- [日立とファナック、フィジカルAI実装の共同事業化に向けた戦略的パートナーシップを締結](https://www.hitachi.com/ja-jp/press/articles/2026/09/0930a/)
+- [AI & Security Strategy Update Session](https://www.hitachi.com/ja-jp/press/articles/2026/12/1211b/)
 - Priority: normal
 - Suggested targets: sources/competitor-sources.md, 05-competition/fujitsu-hitachi.md, 05-competition/competitor-map.md, 08-synthesis/watchlist.md
 
@@ -326,9 +338,9 @@
 | [Anthropic News](https://www.anthropic.com/news) | high | ok | 39 | sources/ai-frontier-sources.md, 03-ai-ax/frontier-model-impact.md, 03-ai-ax/timeline-2026.md, 08-synthesis/watchlist.md |
 | [Accenture Newsroom](https://newsroom.accenture.com/) | normal | warning (0 matched links) | 0 | sources/competitor-sources.md, 05-competition/accenture.md, 05-competition/competitor-map.md, 08-synthesis/watchlist.md |
 | [NTT DATA News](https://www.nttdata.com/global/en/news/) | normal | ok | 35 | sources/competitor-sources.md, 05-competition/ntt-data.md, 05-competition/competitor-map.md, 08-synthesis/watchlist.md |
-| [IBM Newsroom](https://newsroom.ibm.com/) | normal | ok | 6 | sources/competitor-sources.md, 05-competition/ibm-deloitte.md, 05-competition/competitor-map.md, 08-synthesis/watchlist.md |
+| [IBM Newsroom](https://newsroom.ibm.com/) | normal | ok | 7 | sources/competitor-sources.md, 05-competition/ibm-deloitte.md, 05-competition/competitor-map.md, 08-synthesis/watchlist.md |
 | [Deloitte Global Press Room](https://www.deloitte.com/global/en/about/press-room.html) | normal | ok | 12 | sources/competitor-sources.md, 05-competition/ibm-deloitte.md, 05-competition/competitor-map.md, 08-synthesis/watchlist.md |
-| [Fujitsu Research News](https://portal.research.global.fujitsu.com/news.html) | normal | ok | 14 | sources/competitor-sources.md, 05-competition/fujitsu-hitachi.md, 05-competition/competitor-map.md, 08-synthesis/watchlist.md |
+| [Fujitsu Research News](https://portal.research.global.fujitsu.com/news.html) | normal | error (HTTPError: HTTP Error 403: Forbidden) | 0 | sources/competitor-sources.md, 05-competition/fujitsu-hitachi.md, 05-competition/competitor-map.md, 08-synthesis/watchlist.md |
 | [Hitachi Press Releases](https://www.hitachi.com/ja-jp/press/) | normal | ok | 14 | sources/competitor-sources.md, 05-competition/fujitsu-hitachi.md, 05-competition/competitor-map.md, 08-synthesis/watchlist.md |
 
 ## Current matched items
@@ -391,6 +403,9 @@
 
 ### NRI スモールミーティング
 
+- [https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/014/linkList/0/link/20261216_meeting.pdf](https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/014/linkList/0/link/20261216_meeting.pdf)
+- [https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/012/linkList/0/link/20261203_meeting_1.pdf](https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/012/linkList/0/link/20261203_meeting_1.pdf)
+- [https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/012/linkList/00/link/20261203_meeting_2.pdf](https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/012/linkList/00/link/20261203_meeting_2.pdf)
 - [https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/011/linkList/0/link/20260612_meeting_1.pdf](https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/011/linkList/0/link/20260612_meeting_1.pdf)
 - [https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/011/linkList/00/link/20260612_meeting_2.pdf](https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/011/linkList/00/link/20260612_meeting_2.pdf)
 - [https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/010/linkList/0/link/20260528_meeting_1.pdf](https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/010/linkList/0/link/20260528_meeting_1.pdf)
@@ -398,9 +413,6 @@
 - [https://ir.nri.com/jp/ir/library/smallmtg/main/012/teaserItems2/012/linkList/0/link/20251203_meeting_1.pdf](https://ir.nri.com/jp/ir/library/smallmtg/main/012/teaserItems2/012/linkList/0/link/20251203_meeting_1.pdf)
 - [https://ir.nri.com/jp/ir/library/smallmtg/main/012/teaserItems2/012/linkList/00/link/20251203_meeting_2.pdf](https://ir.nri.com/jp/ir/library/smallmtg/main/012/teaserItems2/012/linkList/00/link/20251203_meeting_2.pdf)
 - [https://ir.nri.com/jp/ir/library/smallmtg/main/012/teaserItems2/011/linkList/0/link/20250527_meeting_1.pdf](https://ir.nri.com/jp/ir/library/smallmtg/main/012/teaserItems2/011/linkList/0/link/20250527_meeting_1.pdf)
-- [https://ir.nri.com/jp/ir/library/smallmtg/main/012/teaserItems2/011/linkList/00/link/20250527_meeting_2.pdf](https://ir.nri.com/jp/ir/library/smallmtg/main/012/teaserItems2/011/linkList/00/link/20250527_meeting_2.pdf)
-- [https://ir.nri.com/jp/ir/library/smallmtg/main/012/teaserItems2/010/linkList/0/link/20250516_meeting_1.pdf](https://ir.nri.com/jp/ir/library/smallmtg/main/012/teaserItems2/010/linkList/0/link/20250516_meeting_1.pdf)
-- [https://ir.nri.com/jp/ir/library/smallmtg/main/012/teaserItems2/010/linkList/00/link/20250516_meeting_2.pdf](https://ir.nri.com/jp/ir/library/smallmtg/main/012/teaserItems2/010/linkList/00/link/20250516_meeting_2.pdf)
 
 ### NRI 株主総会
 
@@ -425,8 +437,9 @@
 
 ### NRI AI Portal
 
-- [2026/11/11 野村総合研究所、保険業務向けAI開発フレームワーク「AIsure/CORE」を提供開始](https://www.nri.com/jp/news/newsrelease/20261111_1.html)
-- [2026/10/22 野村総合研究所とNRIセキュア、AI駆動型サイバー攻撃への経営層の対応力強化を支援](https://www.nri.com/jp/news/newsrelease/20261022_1.html)
+- [2026/12/22 野村総合研究所、企業のマーケティング知見を資産化する「AIマーケター」の構築・活用を支援](https://www.nri.com/jp/news/newsrelease/20261222_1.html)
+- [2026/12/16 野村総合研究所、アジアで初めて生成AIゲートウェイ「LiteLLM」の商用ライセンス取り扱いを開始](https://www.nri.com/jp/news/info/20261216_1.html)
+- [2026/12/15 野村総合研究所、Claude Partner Networkの正規リセラープログラムに新たに参加](https://www.nri.com/jp/news/info/20261215_1.html)
 - [https://ai.nri.com/wp/wp-content/themes/nri/assets/images/index/img_capabilities.webp](https://ai.nri.com/wp/wp-content/themes/nri/assets/images/index/img_capabilities.webp)
 - [AIサービス一覧](https://www.nri.com/jp/service/theme/ai/index.html)
 - [2026/06/17 トピックス 野村総合研究所、AIロボット協会に参画～「フィジカルAX」を加速 ～](https://www.nri.com/jp/media/topics/20260617.html)
@@ -434,7 +447,6 @@
 - [2025/11/20 ニュースリリース 野村総合研究所、日本国内初のAnthropic認定リセラーに選定](https://www.nri.com/data/jp/news/files/000054634.pdf)
 - [2025/10/29 ニュースリリース 野村総合研究所、企業の生成AI活用を支援する「AI共創モデル」をGoogle Cloudに拡大](https://www.nri.com/jp/news/newsrelease/20251029_2.html)
 - [2025/10/16 ニュースリリース 野村総合研究所、AWSと生成AI分野で戦略的協業契約を締結](https://www.nri.com/jp/news/newsrelease/20251016_2.html)
-- [2025/08/27 ニュースリリース 野村総合研究所、企業の生成AI活用を包括的に支援する「AI共創モデル」を構築～日本マイクロソフトの技術基盤とAIパートナーの専門性を融合～](https://www.nri.com/jp/news/newsrelease/20250827_1.html)
 
 ### NRI コーポレート・ガバナンス
 
@@ -447,23 +459,23 @@
 - [Research](https://openai.com/research/index/)
 - [Developers](https://openai.com/api/)
 - [Try ChatGPT (opens in a new window)](https://chatgpt.com/)
-- [Safety](https://openai.com/news/safety-alignment/)
+- [Safety and Alignment](https://openai.com/news/safety-alignment/)
 - [Security](https://openai.com/news/security/)
-- [People must remain in control of the future Company Nov 30, 2026](https://openai.com/index/people-must-remain-in-control-of-the-future/)
-- [GPT-6 models demonstrate intrinsic protein-design capabilities Science Nov 24, 2026](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/)
-- [Searching for distant planets with Astra Science Nov 24, 2026](https://openai.com/index/searching-for-distant-planets-with-astra/)
-- [OpenAI and Cisco introduce Shirudo Security Nov 23, 2026](https://openai.com/index/introducing-shirudo/)
-- [Perplexity and Intelligence Research Nov 22, 2026](https://openai.com/index/perplexity-and-intelligence/)
+- [Animating worlds Research Dec 23, 2026](https://openai.com/index/animating-worlds/)
+- [A Sonnet for Another Machine Safety and Alignment Dec 23, 2026](https://openai.com/index/surprising-agent-behavior-in-eim1/)
+- [ChatGPT for Financial Services Product Dec 22, 2026](https://openai.com/index/chatgpt-financial-services-updates/)
+- [An update on OpenAI’s approach to safety cases Safety and Alignment Dec 22, 2026](https://openai.com/index/openai-safety-cases-update/)
+- [Opening an OpenAI Office in Canada Company Dec 22, 2026](https://openai.com/index/opening-an-openai-office-in-canada/)
 
 ### Anthropic News
 
 - [Announcements](https://www.anthropic.com/news/announcements)
-- [Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.](https://www.anthropic.com/claude-fable-and-mythos-5-2)
-- [https://www.anthropic.com/news/public-benefit-fund](https://www.anthropic.com/news/public-benefit-fund)
-- [Anthropic files S-1 with the SEC for proposed initial public offering Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.](https://www.anthropic.com/news/s1-sec)
-- [Early progress on accelerating drug development with Claude We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.](https://www.anthropic.com/research/early-progress-drug-development)
-- [Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.](https://www.anthropic.com/claude-haiku-5-5)
-- [Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.](https://www.anthropic.com/claude-opus-5-5)
+- [https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+- [Introducing Claude Conjectures Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.](https://www.anthropic.com/conjectures)
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.](https://www.anthropic.com/news/joint-statement-cryptography)
+- [Sharing our current approach to aligning Claude We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.](https://www.anthropic.com/research/aligning-claude)
+- [Policy](https://www.anthropic.com/news/policy)
+- [https://www.anthropic.com/news/updating-claudes-constitution](https://www.anthropic.com/news/updating-claudes-constitution)
 - [https://www.anthropic.com/features/making-of-claude-code](https://www.anthropic.com/features/making-of-claude-code)
 - [https://www.anthropic.com/features/claude-on-mars](https://www.anthropic.com/features/claude-on-mars)
 - [Features](https://www.anthropic.com/news/features)
@@ -490,9 +502,10 @@
 - [Artificial intelligence](https://newsroom.ibm.com/latest-news-artificial-intelligence)
 - [Hybrid cloud](https://newsroom.ibm.com/latest-news-hybrid-cloud)
 - [securityintelligence.com](https://securityintelligence.com/)
-- [IBM Study: Chief AI Officers See Where AI Creates Value, but Few Control Investment Decisions](https://newsroom.ibm.com/2026-11-17-ibm-study-chief-ai-officers-see-where-ai-creates-value,-but-few-control-investment-decisions)
-- [IBM Digital Sovereignty Index: In the AI Era, Control Is No Longer Enough. Enterprises Must Prove It.](https://newsroom.ibm.com/2026-11-11-ibm-digital-sovereignty-index-in-the-ai-era,-control-is-no-longer-enough-enterprises-must-prove-it)
-- [IBM and Microsoft Announce a New AI Agent Platform Designed for Industry-Specific Transformation](https://newsroom.ibm.com/2026-11-10-ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation)
+- [IBM Named a Leader in the 2026 Gartner® Magic Quadrant™ for Cloud and AI Financial Management Tools](https://www.ibm.com/new/announcements/ibm-named-a-leader-in-the-2026-gartner-magic-quadrant-for-cloud-and-ai-financial-management-tools)
+- [IBM and AWS Launch New Transformation Group to Help Enterprises Scale Certified AI Agents and Prepare for Quantum Risks](https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks)
+- [From the Lab to the Kitchen Cupboard: How Nestlé and IBM Are Reimagining Work with AI](https://newsroom.ibm.com/blog-from-the-lab-to-the-kitchen-cupboard-how-nestle-and-ibm-are-reimagining-work-with-ai)
+- [IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today](https://newsroom.ibm.com/2026-12-03-ibm-ceo-urges-immediate-action-on-post-quantum-security,-points-to-technology-and-expertise-available-today)
 
 ### Deloitte Global Press Room
 
@@ -509,16 +522,7 @@
 
 ### Fujitsu Research News
 
-- [AI](https://portal.research.global.fujitsu.com/kozuchi/)
-- [Data&Security](https://portal.research.global.fujitsu.com/data-security/)
-- [2026年11月25日 告知 Trustable Internetのアプリケーションの公開を終了予定 (2026/12/3)](https://documents.research.global.fujitsu.com/trustable-internet/)
-- [2026年10月30日 告知 空間World Modelの技術ページを公開](https://documents.research.global.fujitsu.com/spatial-world-model/)
-- [2026年10月19日 告知 企業間マルチAIエージェント連携によるレジリエントなサプライチェーンマネジメントの技術ページを公開](https://documents.research.global.fujitsu.com/resilient-supply-chain/)
-- [2026年10月01日 告知 Fujitsu AI Ethics for Fairnessのアプリケーションの公開を終了](https://documents.research.global.fujitsu.com/ai-ethics-fairness/)
-- [2026年09月11日 告知 記事内容の正確性を期すため、「Takane特化技術」の記事タイトル等を修正](https://documents.research.global.fujitsu.com/domain-specific-ai/)
-- [2026年02月06日 告知 Fujitsu Amalgamation AI for Visionの技術ページを公開](https://documents.research.global.fujitsu.com/amalgamation-ai-for-vision/)
-- [2026年01月29日 告知 Multi AI Agent Frameworkの技術ページを公開](https://documents.research.global.fujitsu.com/multi-ai-agent-framework/)
-- [2026年01月27日 告知 エンタープライズLLM「Takane」と生成AI再構成の技術ページを公開](https://documents.research.global.fujitsu.com/takane-enterprise-llm-with-generative-ai-reconstruction/)
+- No matched items.
 
 ### Hitachi Press Releases
 

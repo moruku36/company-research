@@ -1,47 +1,47 @@
 {
   "initialized": true,
-  "last_run_jst": "2026-12-02T00:58:13+09:00",
+  "last_run_jst": "2027-01-01T15:42:06+09:00",
   "schema_version": 1,
   "sources": {
     "accenture-news": {
-      "content_sha256": "821a08725e5de5e41a919feb4b32ddee0553a46af9d71334886bb4a308e88d4e",
+      "content_sha256": "ac15059cd2711d13be262a4d7198eb060bb407f607acf608af15d4e626ed9840",
       "current_items": [],
       "etag": "",
-      "last_modified": "Fri, 16 Oct 2026 21:19:26 GMT",
+      "last_modified": "Wed, 23 Dec 2026 09:09:55 GMT",
       "last_status": 200,
       "seen_urls": [],
       "url": "https://newsroom.accenture.com/"
     },
     "anthropic-news": {
-      "content_sha256": "5f971a5176749b8075577b3f0de22c4efa0f695258fb5768f6a0388a6adfa74e",
+      "content_sha256": "ace44522a3d064a8f96173a8a9fa8100cd671cbc5740b8e3314f7d99340e4ca6",
       "current_items": [
         {
           "title": "Announcements",
           "url": "https://www.anthropic.com/news/announcements"
         },
         {
-          "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
-          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+          "title": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
         },
         {
-          "title": "https://www.anthropic.com/news/public-benefit-fund",
-          "url": "https://www.anthropic.com/news/public-benefit-fund"
+          "title": "Introducing Claude Conjectures Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.",
+          "url": "https://www.anthropic.com/conjectures"
         },
         {
-          "title": "Anthropic files S-1 with the SEC for proposed initial public offering Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
-          "url": "https://www.anthropic.com/news/s1-sec"
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
         },
         {
-          "title": "Early progress on accelerating drug development with Claude We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.",
-          "url": "https://www.anthropic.com/research/early-progress-drug-development"
+          "title": "Sharing our current approach to aligning Claude We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+          "url": "https://www.anthropic.com/research/aligning-claude"
         },
         {
-          "title": "Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
-          "url": "https://www.anthropic.com/claude-haiku-5-5"
+          "title": "Policy",
+          "url": "https://www.anthropic.com/news/policy"
         },
         {
-          "title": "Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.",
-          "url": "https://www.anthropic.com/claude-opus-5-5"
+          "title": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution"
         },
         {
           "title": "https://www.anthropic.com/features/making-of-claude-code",
@@ -64,6 +64,42 @@
           "url": "https://www.anthropic.com/features/project-deal"
         },
         {
+          "title": "Piloting a speed limit on AI self-improvement",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+        },
+        {
+          "title": "Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        },
+        {
+          "title": "Safeguards",
+          "url": "https://www.anthropic.com/news/safeguards"
+        },
+        {
+          "title": "Advancing the Model Hardware Standard with Arm",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+        },
+        {
+          "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+        },
+        {
+          "title": "Security",
+          "url": "https://www.anthropic.com/news/security"
+        },
+        {
+          "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+        },
+        {
+          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "url": "https://www.anthropic.com/news/risk-report-updates"
+        },
+        {
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+        },
+        {
           "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
           "url": "https://www.anthropic.com/news/ipo-close"
         },
@@ -76,6 +112,10 @@
           "url": "https://www.anthropic.com/news/roadshow-launch"
         },
         {
+          "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+        },
+        {
           "title": "AI for Science expands to foundations and research institutions",
           "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions"
         },
@@ -86,6 +126,10 @@
         {
           "title": "Partnerships",
           "url": "https://www.anthropic.com/news/partnerships"
+        },
+        {
+          "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+          "url": "https://www.anthropic.com/news/s1-sec"
         },
         {
           "title": "Donating Agent Skills to the Agentic AI Foundation",
@@ -104,60 +148,16 @@
           "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust"
         },
         {
+          "title": "Investing in the public benefit",
+          "url": "https://www.anthropic.com/news/public-benefit-fund"
+        },
+        {
           "title": "An update on independent evaluators",
           "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators"
         },
         {
-          "title": "Policy",
-          "url": "https://www.anthropic.com/news/policy"
-        },
-        {
           "title": "Preparing for the 2026 US midterms",
           "url": "https://www.anthropic.com/news/2026-us-midterms"
-        },
-        {
-          "title": "Safeguards",
-          "url": "https://www.anthropic.com/news/safeguards"
-        },
-        {
-          "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
-          "url": "https://www.anthropic.com/news/singapore-office-opening"
-        },
-        {
-          "title": "Strengthening our defenses against distillation attacks",
-          "url": "https://www.anthropic.com/news/distillation-defenses"
-        },
-        {
-          "title": "Introducing the Anthropic Cyber Mission",
-          "url": "https://www.anthropic.com/news/anthropic-cyber-mission"
-        },
-        {
-          "title": "Security",
-          "url": "https://www.anthropic.com/news/security"
-        },
-        {
-          "title": "2026 Usage Policy update",
-          "url": "https://www.anthropic.com/news/2026-usage-policy-update"
-        },
-        {
-          "title": "Building on our commitment to American scientific discovery",
-          "url": "https://www.anthropic.com/news/genesis-mission-commitment"
-        },
-        {
-          "title": "Expanding the Cyber Verification Program",
-          "url": "https://www.anthropic.com/news/cyber-verification-program"
-        },
-        {
-          "title": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap",
-          "url": "https://www.anthropic.com/news/claude-frontier-academy"
-        },
-        {
-          "title": "Barclays scales Claude to upgrade operations and improve client experience",
-          "url": "https://www.anthropic.com/news/barclays-scales-claude"
-        },
-        {
-          "title": "Introducing Claude Sonnet 5.5",
-          "url": "https://www.anthropic.com/claude-sonnet-5-5"
         },
         {
           "title": "How to get support",
@@ -200,12 +200,14 @@
         "https://www.anthropic.com/claude-fable-and-mythos-5-2",
         "https://www.anthropic.com/claude-haiku-5-5",
         "https://www.anthropic.com/claude-opus-5-5",
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
         "https://www.anthropic.com/claude-sonnet-5-5",
         "https://www.anthropic.com/claude/fable",
         "https://www.anthropic.com/claude/haiku",
         "https://www.anthropic.com/claude/mythos",
         "https://www.anthropic.com/claude/opus",
         "https://www.anthropic.com/claude/sonnet",
+        "https://www.anthropic.com/conjectures",
         "https://www.anthropic.com/features/claude-on-mars",
         "https://www.anthropic.com/features/ebola-response",
         "https://www.anthropic.com/features/making-of-claude-code",
@@ -224,29 +226,39 @@
         "https://www.anthropic.com/news/claude-frontier-academy",
         "https://www.anthropic.com/news/claude-text-watermark",
         "https://www.anthropic.com/news/cyber-verification-program",
+        "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
         "https://www.anthropic.com/news/distillation-defenses",
         "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
         "https://www.anthropic.com/news/enterprise-frontier-safeguards",
         "https://www.anthropic.com/news/expanding-partnership-gsa",
+        "https://www.anthropic.com/news/expanding-safeguards-ai-research",
         "https://www.anthropic.com/news/expanding-support-for-scientists",
         "https://www.anthropic.com/news/features",
         "https://www.anthropic.com/news/genesis-mission-commitment",
         "https://www.anthropic.com/news/improving-alignment-security-efforts",
         "https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards",
         "https://www.anthropic.com/news/ipo-close",
+        "https://www.anthropic.com/news/joint-statement-cryptography",
+        "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
         "https://www.anthropic.com/news/life-sciences-verification-program",
+        "https://www.anthropic.com/news/model-hardware-standard-arm",
         "https://www.anthropic.com/news/model-hardware-standard-research-preview",
         "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
         "https://www.anthropic.com/news/partnerships",
+        "https://www.anthropic.com/news/piloting-a-speed-limit",
         "https://www.anthropic.com/news/policy",
+        "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
         "https://www.anthropic.com/news/product",
         "https://www.anthropic.com/news/public-benefit-fund",
+        "https://www.anthropic.com/news/risk-report-updates",
         "https://www.anthropic.com/news/roadshow-launch",
         "https://www.anthropic.com/news/s1-sec",
         "https://www.anthropic.com/news/safeguards",
         "https://www.anthropic.com/news/security",
         "https://www.anthropic.com/news/singapore-office-opening",
+        "https://www.anthropic.com/news/updating-claudes-constitution",
         "https://www.anthropic.com/news/wellbeing-research-grants",
+        "https://www.anthropic.com/research/aligning-claude",
         "https://www.anthropic.com/research/early-progress-drug-development",
         "https://www.anthropic.com/search?topic=agents",
         "https://www.anthropic.com/threat-intelligence-report-september-2026",
@@ -255,7 +267,7 @@
       "url": "https://www.anthropic.com/news"
     },
     "deloitte-news": {
-      "content_sha256": "3a93837129e96fd60353358d170c9810ad5f40ed260aea457b0933304cf011be",
+      "content_sha256": "9b23f4edbdf439e84092a01a466c077f67c7e719ddef3904b9c92e266a07844a",
       "current_items": [
         {
           "title": "Artificial Intelligence",
@@ -306,8 +318,8 @@
           "url": "https://www.deloitte.com/global/en/services/consulting/services/engineering-ai-data.html?icid=bn_core-business-operations"
         }
       ],
-      "etag": "\"3e2ba-6618e0970f8c8-gzip\"",
-      "last_modified": "Tue, 01 Dec 2026 08:08:51 GMT",
+      "etag": "W/\"3db9f-663fc394c1976-gzip\"",
+      "last_modified": "Fri, 01 Jan 2027 06:26:44 GMT",
       "last_status": 200,
       "seen_urls": [
         "https://www.deloitte.com/global/en/industries/consumer/about/airlines-and-aviation.html?icid=top_airlines-and-aviation",
@@ -407,7 +419,7 @@
       "url": "https://portal.research.global.fujitsu.com/news.html"
     },
     "hitachi-press": {
-      "content_sha256": "7c8cccdb9c434b4ee393a93d054ef671858f688d5b8b0ee77ef6b11eba606e18",
+      "content_sha256": "f0d0159073696c56eec9c01a27c9ba36b2aa03ad8f74e6a4323794c0368a4d4b",
       "current_items": [
         {
           "title": "車両 (英語)",
@@ -454,8 +466,8 @@
           "url": "https://www.hitachi.com/ja-jp/sustainability/governance/"
         },
         {
-          "title": "日立、次世代AIデータセンターの電力消費量を低減するGPU冷却用コールドプレートを開発",
-          "url": "https://www.hitachi.com/ja-jp/press/articles/2026/10/1021a/"
+          "title": "AI & Security Strategy Update Session",
+          "url": "https://www.hitachi.com/ja-jp/press/articles/2026/12/1211b/"
         },
         {
           "title": "日立とファナック、フィジカルAI実装の共同事業化に向けた戦略的パートナーシップを締結",
@@ -473,6 +485,7 @@
         "https://www.hitachi.com/ja-jp/press/articles/2026/09/0903b/",
         "https://www.hitachi.com/ja-jp/press/articles/2026/09/0930a/",
         "https://www.hitachi.com/ja-jp/press/articles/2026/10/1021a/",
+        "https://www.hitachi.com/ja-jp/press/articles/2026/12/1211b/",
         "https://www.hitachi.com/ja-jp/sustainability/",
         "https://www.hitachi.com/ja-jp/sustainability/download/",
         "https://www.hitachi.com/ja-jp/sustainability/environment/",
@@ -488,7 +501,7 @@
       "url": "https://www.hitachi.com/ja-jp/press/"
     },
     "ibm-news": {
-      "content_sha256": "793271c9f117ea0e564c33c3f8d67e217aa0fd1f93887d4feee8a86affaf63ca",
+      "content_sha256": "e5c1c0f85abe45f92a40fbf39392dd3f93abbefd73426e3047d65e5c72921919",
       "current_items": [
         {
           "title": "Artificial intelligence",
@@ -503,20 +516,24 @@
           "url": "https://securityintelligence.com/"
         },
         {
-          "title": "IBM Study: Chief AI Officers See Where AI Creates Value, but Few Control Investment Decisions",
-          "url": "https://newsroom.ibm.com/2026-11-17-ibm-study-chief-ai-officers-see-where-ai-creates-value,-but-few-control-investment-decisions"
+          "title": "IBM Named a Leader in the 2026 Gartner® Magic Quadrant™ for Cloud and AI Financial Management Tools",
+          "url": "https://www.ibm.com/new/announcements/ibm-named-a-leader-in-the-2026-gartner-magic-quadrant-for-cloud-and-ai-financial-management-tools"
         },
         {
-          "title": "IBM Digital Sovereignty Index: In the AI Era, Control Is No Longer Enough. Enterprises Must Prove It.",
-          "url": "https://newsroom.ibm.com/2026-11-11-ibm-digital-sovereignty-index-in-the-ai-era,-control-is-no-longer-enough-enterprises-must-prove-it"
+          "title": "IBM and AWS Launch New Transformation Group to Help Enterprises Scale Certified AI Agents and Prepare for Quantum Risks",
+          "url": "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks"
         },
         {
-          "title": "IBM and Microsoft Announce a New AI Agent Platform Designed for Industry-Specific Transformation",
-          "url": "https://newsroom.ibm.com/2026-11-10-ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation"
+          "title": "From the Lab to the Kitchen Cupboard: How Nestlé and IBM Are Reimagining Work with AI",
+          "url": "https://newsroom.ibm.com/blog-from-the-lab-to-the-kitchen-cupboard-how-nestle-and-ibm-are-reimagining-work-with-ai"
+        },
+        {
+          "title": "IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today",
+          "url": "https://newsroom.ibm.com/2026-12-03-ibm-ceo-urges-immediate-action-on-post-quantum-security,-points-to-technology-and-expertise-available-today"
         }
       ],
       "etag": "",
-      "last_modified": "Tue, 01 Dec 2026 14:32:31 GMT",
+      "last_modified": "Fri, 01 Jan 2027 03:53:47 GMT",
       "last_status": 200,
       "seen_urls": [
         "https://newsroom.ibm.com/2026-09-10-ibm-and-nasa-release-open-source-ai-model-to-support-lunar-exploration",
@@ -529,13 +546,17 @@
         "https://newsroom.ibm.com/2026-11-10-ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation",
         "https://newsroom.ibm.com/2026-11-11-ibm-digital-sovereignty-index-in-the-ai-era,-control-is-no-longer-enough-enterprises-must-prove-it",
         "https://newsroom.ibm.com/2026-11-17-ibm-study-chief-ai-officers-see-where-ai-creates-value,-but-few-control-investment-decisions",
+        "https://newsroom.ibm.com/2026-12-03-ibm-ceo-urges-immediate-action-on-post-quantum-security,-points-to-technology-and-expertise-available-today",
+        "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks",
         "https://newsroom.ibm.com/blog-building-trust-into-the-next-generation-of-ai-agents",
+        "https://newsroom.ibm.com/blog-from-the-lab-to-the-kitchen-cupboard-how-nestle-and-ibm-are-reimagining-work-with-ai",
         "https://newsroom.ibm.com/latest-news-artificial-intelligence",
         "https://newsroom.ibm.com/latest-news-hybrid-cloud",
         "https://securityintelligence.com/",
         "https://www.ibm.com/new/announcements/ibm-agent-identity-is-now-generally-available-building-trust-for-the-agentic-era",
         "https://www.ibm.com/new/announcements/ibm-bob-premium-package-for-z-expands-with-on-premises-deployment-and-new-saas-capabilities",
         "https://www.ibm.com/new/announcements/ibm-concert-platform-advances-the-path-to-cross-domain-agentic-it-operations",
+        "https://www.ibm.com/new/announcements/ibm-named-a-leader-in-the-2026-gartner-magic-quadrant-for-cloud-and-ai-financial-management-tools",
         "https://www.ibm.com/new/announcements/ibm-watsonx-orchestrate-advances-enterprise-ai-agent-management-with-new-capabilities-at-techxchange-2026",
         "https://www.ibm.com/new/announcements/securing-ai-agents-from-identity-to-access-to-action",
         "https://www.ibm.com/new/announcements/securing-ai-assisted-software-delivery-with-ibm-bob-premium-package-for-devsecops",
@@ -544,15 +565,19 @@
       "url": "https://newsroom.ibm.com/"
     },
     "nri-ai-portal": {
-      "content_sha256": "a287602c2c209800d63300e04429c4527a7d73c3d0dd2853dbf2223179cc231b",
+      "content_sha256": "85b9ac1ed9602080dffd020106eb664846e075b58180fdc77e0b95b0c33d536c",
       "current_items": [
         {
-          "title": "2026/11/11 野村総合研究所、保険業務向けAI開発フレームワーク「AIsure/CORE」を提供開始",
-          "url": "https://www.nri.com/jp/news/newsrelease/20261111_1.html"
+          "title": "2026/12/22 野村総合研究所、企業のマーケティング知見を資産化する「AIマーケター」の構築・活用を支援",
+          "url": "https://www.nri.com/jp/news/newsrelease/20261222_1.html"
         },
         {
-          "title": "2026/10/22 野村総合研究所とNRIセキュア、AI駆動型サイバー攻撃への経営層の対応力強化を支援",
-          "url": "https://www.nri.com/jp/news/newsrelease/20261022_1.html"
+          "title": "2026/12/16 野村総合研究所、アジアで初めて生成AIゲートウェイ「LiteLLM」の商用ライセンス取り扱いを開始",
+          "url": "https://www.nri.com/jp/news/info/20261216_1.html"
+        },
+        {
+          "title": "2026/12/15 野村総合研究所、Claude Partner Networkの正規リセラープログラムに新たに参加",
+          "url": "https://www.nri.com/jp/news/info/20261215_1.html"
         },
         {
           "title": "https://ai.nri.com/wp/wp-content/themes/nri/assets/images/index/img_capabilities.webp",
@@ -599,12 +624,88 @@
           "url": "https://www.nri.com/jp/news/info/20240307_2.html"
         },
         {
+          "title": "2026/12/23 AIの「次」にどう備えるか｜エマージングテクノロジーと「ちょうどいい」セキュリティガバナンス",
+          "url": "https://www.nri.com/jp/media/journal/20261223.html"
+        },
+        {
+          "title": "2026/12/21 AI駆動開発、次は何する？ ～本格導入に向けた現在地と論点～｜ウェビナー開催レポート",
+          "url": "https://www.nri.com/jp/media/column/scs_blog/20261221.html"
+        },
+        {
+          "title": "2026/12/21 AIエージェントと迎える新たな時代",
+          "url": "https://www.nri.com/jp/media/journal/20261221.html"
+        },
+        {
+          "title": "2026/12/14 生成AIが変える購買フローとLLMO対策",
+          "url": "https://www.nri.com/jp/knowledge/publication/region_202612/06.html"
+        },
+        {
+          "title": "2026/12/14 生成AI時代のデジタル広告業務プロセス",
+          "url": "https://www.nri.com/jp/knowledge/publication/region_202612/04.html"
+        },
+        {
+          "title": "2026/12/14 AIが変える購買行動：「残したい体験」と「手放したい作業」",
+          "url": "https://www.nri.com/jp/knowledge/publication/region_202612/03.html"
+        },
+        {
+          "title": "2026/12/14 AI受容性の日中米独4カ国比較にみるマーケティング戦略",
+          "url": "https://www.nri.com/jp/knowledge/publication/region_202612/02.html"
+        },
+        {
+          "title": "2026/12/14 生活者のAI利用の受容性と企業の対応",
+          "url": "https://www.nri.com/jp/knowledge/publication/region_202612/01.html"
+        },
+        {
+          "title": "2026/12/10 連載：AI時代のオントロジー活用 ― その役割と導入の現実 第1回 なぜいま、オントロジーなのか ― 文書を渡すだけでは越えられない壁と、オントロジーの役割",
+          "url": "https://www.nri.com/jp/media/column/scs_blog/20261210.html"
+        },
+        {
+          "title": "2026/12/09 生成AIの変革を、社会全体で前に進める",
+          "url": "https://www.nri.com/jp/media/journal/professional/KenSato.html"
+        },
+        {
+          "title": "2026/12/08 野村総合研究所、レガシーシステムをAI駆動開発に適したJavaシステムへ刷新するソリューションを提供開始",
+          "url": "https://www.nri.com/jp/news/newsrelease/20261208_1.html"
+        },
+        {
+          "title": "2026/12/08 GXコラム｜AI時代におけるデータセンターのエネルギー使用合理化",
+          "url": "https://www.nri.com/jp/media/column/mcs_blog/20261208.html"
+        },
+        {
+          "title": "2026/12/07 使いづらいのは、切り口がズレているからだ ～経済モデルGTAPをAIが動かすまで～",
+          "url": "https://www.nri.com/jp/media/column/extending_society_with_ai/20261207.html"
+        },
+        {
+          "title": "2026/12/07 AIが一斉に売りボタンを押す日",
+          "url": "https://www.nri.com/jp/knowledge/publication/kinyu_itf_202612/08.html"
+        },
+        {
+          "title": "2026/12/07 中国金融分野におけるAI規制",
+          "url": "https://www.nri.com/jp/knowledge/publication/kinyu_itf_202612/07.html"
+        },
+        {
+          "title": "2026/12/07 意思決定を支援する「データエージェント」の可能性と課題",
+          "url": "https://www.nri.com/jp/knowledge/publication/kinyu_itf_202612/06.html"
+        },
+        {
+          "title": "2026/12/07 野村総合研究所、AI駆動時代の統合運用自動化プラットフォーム「mPLAT/Flux」を提供開始",
+          "url": "https://www.nri.com/jp/news/info/20261207_1.html"
+        },
+        {
+          "title": "2026/11/30 エージェント時代のAIガバナンス ～経営・プロセス・技術の3層ガードレールによる攻めと守りの両立～｜ウェビナー開催レポート",
+          "url": "https://www.nri.com/jp/media/column/scs_blog/20261130.html"
+        },
+        {
           "title": "2026/11/20 AI時代に求められる経営者の覚悟",
           "url": "https://www.nri.com/jp/media/journal/20261120.html"
         },
         {
           "title": "2026/11/17 AIが変える健康の未来",
           "url": "https://www.nri.com/jp/knowledge/report/20261117_1.html"
+        },
+        {
+          "title": "2026/11/11 野村総合研究所、保険業務向けAI開発フレームワーク「AIsure/CORE」を提供開始",
+          "url": "https://www.nri.com/jp/news/newsrelease/20261111_1.html"
         },
         {
           "title": "2026/11/09 AIの時間短縮の実態とAI投資を継続する意義",
@@ -625,86 +726,6 @@
         {
           "title": "2026/11/05 経済安全保障下における金融機関のAIガバナンス",
           "url": "https://www.nri.com/jp/knowledge/publication/kinyu_itf_202611/06.html"
-        },
-        {
-          "title": "2026/11/02 AI時代に求められる経営者の覚悟",
-          "url": "https://www.nri.com/jp/knowledge/publication/chitekishisan_202609/01.html"
-        },
-        {
-          "title": "2026/10/26 ASEANにおけるAI活用を成功に導くビジョンロードマップ",
-          "url": "https://www.nri.com/jp/knowledge/publication/region_202610_2/04.html"
-        },
-        {
-          "title": "2026/10/26 タイ製造業の転換点：AI投資をコスト削減から企業価値向上へ",
-          "url": "https://www.nri.com/jp/knowledge/publication/region_202610_2/03.html"
-        },
-        {
-          "title": "2026/10/26 ASEANコングロマリットのAI戦略",
-          "url": "https://www.nri.com/jp/knowledge/publication/region_202610_2/02.html"
-        },
-        {
-          "title": "2026/10/26 タイ国家AI戦略の最前線と日タイ協業の行方",
-          "url": "https://www.nri.com/jp/knowledge/publication/region_202610_2/01.html"
-        },
-        {
-          "title": "2026/10/20 フィジカルAI（日経文庫）",
-          "url": "https://www.nri.com/jp/knowledge/book/20261021.html"
-        },
-        {
-          "title": "2026/10/15 NRIセキュア、AI駆動開発のセキュリティ対策を支援するサービスを提供開始",
-          "url": "https://www.nri.com/jp/news/newsrelease/20261015_1.html"
-        },
-        {
-          "title": "2026/10/08 会話型CXデザイン ～AIのふるまいに”らしさ”を実装する～｜ウェビナー開催レポート",
-          "url": "https://www.nri.com/jp/media/column/scs_blog/20261008.html"
-        },
-        {
-          "title": "2026/10/06 製造業におけるAI・ロボット技術活用の潮流［後編］日本企業にとっての新たな事業機会",
-          "url": "https://www.nri.com/jp/media/column/mcs_blog/20261006.html"
-        },
-        {
-          "title": "2026/10/05 中国金融業界におけるAIエージェントの活用",
-          "url": "https://www.nri.com/jp/knowledge/publication/kinyu_itf_202610/07.html"
-        },
-        {
-          "title": "2026/10/05 AIエージェントの普及と金融インフラの将来図",
-          "url": "https://www.nri.com/jp/knowledge/publication/kinyu_itf_202610/05.html"
-        },
-        {
-          "title": "2026/10/05 台湾におけるAI産業発展および政策からの示唆",
-          "url": "https://www.nri.com/jp/knowledge/publication/region_202609_2/03.html"
-        },
-        {
-          "title": "2026/10/05 米国AIインパクトから読み解く「グローバル×政策（Public）」の論点",
-          "url": "https://www.nri.com/jp/knowledge/publication/region_202609_2/01.html"
-        },
-        {
-          "title": "2026/10/05 フロンティアAI時代のサイバー安全保障",
-          "url": "https://www.nri.com/jp/knowledge/publication/chitekishisan_202608/05.html"
-        },
-        {
-          "title": "2026/09/24 複雑化する社会の「意思決定」にAIをどう活かすか",
-          "url": "https://www.nri.com/jp/media/column/mizutani/20260924.html"
-        },
-        {
-          "title": "2026/09/17 NRIセキュア、「フロンティアAI対応プロアクティブ脆弱性診断」のデータ取り扱い体制を強化",
-          "url": "https://www.nri.com/jp/news/info/20260917_1.html"
-        },
-        {
-          "title": "2026/09/16 野村総合研究所、三菱重工業とAIを始めとしたデジタル技術を活用した業務プロセス改革への共同検討と実践活動を開始",
-          "url": "https://www.nri.com/jp/news/info/20260916_1.html"
-        },
-        {
-          "title": "2026/09/07 オーケストラのボウイング決めにAI使ってみた話",
-          "url": "https://www.nri.com/jp/knowledge/publication/kinyu_itf_202609/08.html"
-        },
-        {
-          "title": "2026/09/07 AIをフル活用したトランスフォーメーション",
-          "url": "https://www.nri.com/jp/knowledge/publication/chitekishisan_202607/01.html"
-        },
-        {
-          "title": "2026/08/31 自治体防災・災害対応における生成AI活用のあり方",
-          "url": "https://www.nri.com/jp/knowledge/publication/region_202608_2/02.html"
         }
       ],
       "etag": "",
@@ -731,6 +752,9 @@
         "https://www.nri.com/jp/knowledge/publication/kinyu_itf_202610/07.html",
         "https://www.nri.com/jp/knowledge/publication/kinyu_itf_202611/05.html",
         "https://www.nri.com/jp/knowledge/publication/kinyu_itf_202611/06.html",
+        "https://www.nri.com/jp/knowledge/publication/kinyu_itf_202612/06.html",
+        "https://www.nri.com/jp/knowledge/publication/kinyu_itf_202612/07.html",
+        "https://www.nri.com/jp/knowledge/publication/kinyu_itf_202612/08.html",
         "https://www.nri.com/jp/knowledge/publication/region_202606_2/04.html",
         "https://www.nri.com/jp/knowledge/publication/region_202608_2/02.html",
         "https://www.nri.com/jp/knowledge/publication/region_202609_2/01.html",
@@ -742,18 +766,31 @@
         "https://www.nri.com/jp/knowledge/publication/region_202611/02.html",
         "https://www.nri.com/jp/knowledge/publication/region_202611/04.html",
         "https://www.nri.com/jp/knowledge/publication/region_202611/05.html",
+        "https://www.nri.com/jp/knowledge/publication/region_202612/01.html",
+        "https://www.nri.com/jp/knowledge/publication/region_202612/02.html",
+        "https://www.nri.com/jp/knowledge/publication/region_202612/03.html",
+        "https://www.nri.com/jp/knowledge/publication/region_202612/04.html",
+        "https://www.nri.com/jp/knowledge/publication/region_202612/06.html",
         "https://www.nri.com/jp/knowledge/report/20261117_1.html",
         "https://www.nri.com/jp/media/column/extending_society_with_ai/20260702.html",
         "https://www.nri.com/jp/media/column/extending_society_with_ai/20260703.html",
         "https://www.nri.com/jp/media/column/extending_society_with_ai/20260724.html",
+        "https://www.nri.com/jp/media/column/extending_society_with_ai/20261207.html",
         "https://www.nri.com/jp/media/column/mcs_blog/20260818.html",
         "https://www.nri.com/jp/media/column/mcs_blog/20261006.html",
+        "https://www.nri.com/jp/media/column/mcs_blog/20261208.html",
         "https://www.nri.com/jp/media/column/mizutani/20260924.html",
         "https://www.nri.com/jp/media/column/scs_blog/20260807.html",
         "https://www.nri.com/jp/media/column/scs_blog/20261008.html",
+        "https://www.nri.com/jp/media/column/scs_blog/20261130.html",
+        "https://www.nri.com/jp/media/column/scs_blog/20261210.html",
+        "https://www.nri.com/jp/media/column/scs_blog/20261221.html",
         "https://www.nri.com/jp/media/journal/20260624.html",
         "https://www.nri.com/jp/media/journal/20260820.html",
         "https://www.nri.com/jp/media/journal/20261120.html",
+        "https://www.nri.com/jp/media/journal/20261221.html",
+        "https://www.nri.com/jp/media/journal/20261223.html",
+        "https://www.nri.com/jp/media/journal/professional/KenSato.html",
         "https://www.nri.com/jp/media/topics/20260617.html",
         "https://www.nri.com/jp/media/topics/20260827.html",
         "https://www.nri.com/jp/news/info/20240307_2.html",
@@ -761,6 +798,9 @@
         "https://www.nri.com/jp/news/info/20260806_1.html",
         "https://www.nri.com/jp/news/info/20260916_1.html",
         "https://www.nri.com/jp/news/info/20260917_1.html",
+        "https://www.nri.com/jp/news/info/20261207_1.html",
+        "https://www.nri.com/jp/news/info/20261215_1.html",
+        "https://www.nri.com/jp/news/info/20261216_1.html",
         "https://www.nri.com/jp/news/info/files/000064467.pdf",
         "https://www.nri.com/jp/news/newsrelease/20240724_1.html",
         "https://www.nri.com/jp/news/newsrelease/20250827_1.html",
@@ -772,6 +812,8 @@
         "https://www.nri.com/jp/news/newsrelease/20261015_1.html",
         "https://www.nri.com/jp/news/newsrelease/20261022_1.html",
         "https://www.nri.com/jp/news/newsrelease/20261111_1.html",
+        "https://www.nri.com/jp/news/newsrelease/20261208_1.html",
+        "https://www.nri.com/jp/news/newsrelease/20261222_1.html",
         "https://www.nri.com/jp/service/solution/solution_ai.html",
         "https://www.nri.com/jp/service/souhatsu/extending_society_with_ai.html",
         "https://www.nri.com/jp/service/theme/ai/generative_ai.html",
@@ -831,8 +873,8 @@
           "url": "https://ir.nri.com/jp/ir/library/business-outline.html"
         }
       ],
-      "etag": "\"a8b5-6617341c0c288\"",
-      "last_modified": "Mon, 30 Nov 2026 00:11:52 GMT",
+      "etag": "\"a8b5-66356dd4b1ea8\"",
+      "last_modified": "Thu, 24 Dec 2026 01:09:51 GMT",
       "last_status": 200,
       "seen_urls": [
         "https://ir.nri.com/jp/ir/library/business-outline.html",
@@ -1014,8 +1056,8 @@
           "url": "https://ir.nri.com/jp/ir/library/financial/main/00/teaserItems1/0115/linkList/0/link/20231026_financialresultspresentation.pdf"
         }
       ],
-      "etag": "\"4da69-661732e9b4930\"",
-      "last_modified": "Mon, 30 Nov 2026 00:06:31 GMT",
+      "etag": "\"4da69-66356cec6f2d0\"",
+      "last_modified": "Thu, 24 Dec 2026 01:05:47 GMT",
       "last_status": 200,
       "seen_urls": [
         "https://ir.nri.com/jp/ir/library/financial/main/00/teaserItems1/0111/linkList/0/link/test0.pdf",
@@ -1099,8 +1141,8 @@
           "url": "https://ir.nri.com/jp/ir/library/report/main/016/teaserItems2/0/link/ar2026_print.pdf"
         }
       ],
-      "etag": "\"da54-66174122a8508\"",
-      "last_modified": "Mon, 30 Nov 2026 01:10:09 GMT",
+      "etag": "\"da54-663576c2a8b40\"",
+      "last_modified": "Thu, 24 Dec 2026 01:49:48 GMT",
       "last_status": 200,
       "seen_urls": [
         "https://ir.nri.com/jp/ir/library/report/main/016/teaserItems2/0/link/ar2026_print.pdf"
@@ -1207,8 +1249,8 @@
           "url": "https://ir.nri.com/jp/ir/library/business-outline.html"
         }
       ],
-      "etag": "\"bc97-6617363a8c878\"",
-      "last_modified": "Mon, 30 Nov 2026 00:21:21 GMT",
+      "etag": "\"bc97-66356deae5828\"",
+      "last_modified": "Thu, 24 Dec 2026 01:10:14 GMT",
       "last_status": 200,
       "seen_urls": [
         "https://ir.nri.com/jp/ir/library/business-outline.html",
@@ -1398,8 +1440,8 @@
           "url": "https://data.swcms.net/file/nri-ir/dam/jcr:e2a86ddc-b472-46e3-a85b-a81caf000fdc/S100DQM3.pdf"
         }
       ],
-      "etag": "\"15529-661734a329c20\"",
-      "last_modified": "Mon, 30 Nov 2026 00:14:14 GMT",
+      "etag": "\"15529-66356faa00fb8\"",
+      "last_modified": "Thu, 24 Dec 2026 01:18:03 GMT",
       "last_status": 200,
       "seen_urls": [
         "https://data.swcms.net/file/nri-ir/dam/jcr:0247afe5-a5be-4888-8f7f-e23a3fe9ce53/S100JJ0L.pdf",
@@ -1540,8 +1582,8 @@
           "url": "https://ir.nri.com/jp/ir/stock/meeting/main/016/teaserItems1/0/linkList/06/link/20210622.pdf"
         }
       ],
-      "etag": "\"12cd0-66173467e3328\"",
-      "last_modified": "Mon, 30 Nov 2026 00:13:12 GMT",
+      "etag": "\"12cd0-66356ce08a410\"",
+      "last_modified": "Thu, 24 Dec 2026 01:05:35 GMT",
       "last_status": 200,
       "seen_urls": [
         "https://ir.nri.com/jp/ir/stock/meeting/main/0113/teaserItems1/0/linkList/00/link/60web.pdf",
@@ -1573,8 +1615,20 @@
       "url": "https://ir.nri.com/jp/ir/stock/meeting.html"
     },
     "nri-small-meeting": {
-      "content_sha256": "4df0e2f2d4aa45f1b8e4e90702ddaa4053226bd4d37447a1801de33b5a66522c",
+      "content_sha256": "2e311f64d333edce2383b331ba0d62555246a5aaf3247d3174dacf3518567e31",
       "current_items": [
+        {
+          "title": "https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/014/linkList/0/link/20261216_meeting.pdf",
+          "url": "https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/014/linkList/0/link/20261216_meeting.pdf"
+        },
+        {
+          "title": "https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/012/linkList/0/link/20261203_meeting_1.pdf",
+          "url": "https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/012/linkList/0/link/20261203_meeting_1.pdf"
+        },
+        {
+          "title": "https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/012/linkList/00/link/20261203_meeting_2.pdf",
+          "url": "https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/012/linkList/00/link/20261203_meeting_2.pdf"
+        },
         {
           "title": "https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/011/linkList/0/link/20260612_meeting_1.pdf",
           "url": "https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/011/linkList/0/link/20260612_meeting_1.pdf"
@@ -1682,22 +1736,10 @@
         {
           "title": "https://ir.nri.com/jp/ir/library/smallmtg/main/015/teaserItems2/08/linkList/0/link/20220601_meeting_1.pdf",
           "url": "https://ir.nri.com/jp/ir/library/smallmtg/main/015/teaserItems2/08/linkList/0/link/20220601_meeting_1.pdf"
-        },
-        {
-          "title": "https://ir.nri.com/jp/ir/library/smallmtg/main/015/teaserItems2/08/linkList/00/link/20220601_meeting_2.pdf",
-          "url": "https://ir.nri.com/jp/ir/library/smallmtg/main/015/teaserItems2/08/linkList/00/link/20220601_meeting_2.pdf"
-        },
-        {
-          "title": "https://ir.nri.com/jp/ir/library/smallmtg/main/015/teaserItems2/09/linkList/0/link/20220518_meeting_1.pdf",
-          "url": "https://ir.nri.com/jp/ir/library/smallmtg/main/015/teaserItems2/09/linkList/0/link/20220518_meeting_1.pdf"
-        },
-        {
-          "title": "https://ir.nri.com/jp/ir/library/smallmtg/main/015/teaserItems2/09/linkList/00/link/20220518_meeting_2.pdf",
-          "url": "https://ir.nri.com/jp/ir/library/smallmtg/main/015/teaserItems2/09/linkList/00/link/20220518_meeting_2.pdf"
         }
       ],
-      "etag": "\"12dd0-66174643c77e8\"",
-      "last_modified": "Mon, 30 Nov 2026 01:33:06 GMT",
+      "etag": "\"13696-66356deaf59f8\"",
+      "last_modified": "Thu, 24 Dec 2026 01:10:14 GMT",
       "last_status": 200,
       "seen_urls": [
         "https://ir.nri.com/jp/ir/library/smallmtg/main/012/teaserItems2/010/linkList/0/link/20250516_meeting_1.pdf",
@@ -1729,12 +1771,15 @@
         "https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/010/linkList/0/link/20260528_meeting_1.pdf",
         "https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/010/linkList/00/link/20260528_meeting_2.pdf",
         "https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/011/linkList/0/link/20260612_meeting_1.pdf",
-        "https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/011/linkList/00/link/20260612_meeting_2.pdf"
+        "https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/011/linkList/00/link/20260612_meeting_2.pdf",
+        "https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/012/linkList/0/link/20261203_meeting_1.pdf",
+        "https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/012/linkList/00/link/20261203_meeting_2.pdf",
+        "https://ir.nri.com/jp/ir/library/smallmtg/main/019/teaserItems2/014/linkList/0/link/20261216_meeting.pdf"
       ],
       "url": "https://ir.nri.com/jp/ir/library/smallmtg.html"
     },
     "nttdata-news": {
-      "content_sha256": "8e53cb05c1e6c8ad763fde4dc9b35090bcf2b7342e8d7d7b8db3dbb4a2c0cbe7",
+      "content_sha256": "0a041452bd1dfa7263a95e8b92583240d8b56a90963b2c91dd68e746ae555e5c",
       "current_items": [
         {
           "title": "https://www.nttdata.com/global/en",
@@ -1920,7 +1965,7 @@
       "url": "https://www.nttdata.com/global/en/news/"
     },
     "openai-news": {
-      "content_sha256": "7fe4a891abef5e3b3920001b2ad2b50a2dab594a9d8002b67de06f99aa0316f0",
+      "content_sha256": "a49af2551d32d3a1321d1bc647388dc9719611af1f4774bb37c2d45cc4aed406",
       "current_items": [
         {
           "title": "Research",
@@ -1935,7 +1980,7 @@
           "url": "https://chatgpt.com/"
         },
         {
-          "title": "Safety",
+          "title": "Safety and Alignment",
           "url": "https://openai.com/news/safety-alignment/"
         },
         {
@@ -1943,40 +1988,44 @@
           "url": "https://openai.com/news/security/"
         },
         {
-          "title": "People must remain in control of the future Company Nov 30, 2026",
-          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+          "title": "Animating worlds Research Dec 23, 2026",
+          "url": "https://openai.com/index/animating-worlds/"
         },
         {
-          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities Science Nov 24, 2026",
-          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"
+          "title": "A Sonnet for Another Machine Safety and Alignment Dec 23, 2026",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
         },
         {
-          "title": "Searching for distant planets with Astra Science Nov 24, 2026",
-          "url": "https://openai.com/index/searching-for-distant-planets-with-astra/"
+          "title": "ChatGPT for Financial Services Product Dec 22, 2026",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates/"
         },
         {
-          "title": "OpenAI and Cisco introduce Shirudo Security Nov 23, 2026",
-          "url": "https://openai.com/index/introducing-shirudo/"
+          "title": "An update on OpenAI’s approach to safety cases Safety and Alignment Dec 22, 2026",
+          "url": "https://openai.com/index/openai-safety-cases-update/"
         },
         {
-          "title": "Perplexity and Intelligence Research Nov 22, 2026",
-          "url": "https://openai.com/index/perplexity-and-intelligence/"
+          "title": "Opening an OpenAI Office in Canada Company Dec 22, 2026",
+          "url": "https://openai.com/index/opening-an-openai-office-in-canada/"
         },
         {
-          "title": "MedChemBench: Benchmarking AI for medicinal chemistry Research Nov 20, 2026",
-          "url": "https://openai.com/index/introducing-medchembench/"
+          "title": "Introducing OpenAI Voyager Release Dec 21, 2026",
+          "url": "https://openai.com/index/voyager/"
         },
         {
-          "title": "How OpenAI’s Performance Factory keeps ChatGPT fast Engineering Nov 19, 2026",
-          "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/"
+          "title": "GPT-Ada helps physicists make progress on decades-old problems Science Dec 21, 2026",
+          "url": "https://openai.com/index/gpt-ada-physics/"
         },
         {
-          "title": "The Silent Consensus Intelligence Age Nov 18, 2026",
-          "url": "https://openai.com/index/the-silent-consensus/"
+          "title": "Addendum to GPT‑6.3 Astra System Card: GPT‑Ada Publication Dec 21, 2026 (opens in a new window)",
+          "url": "https://deploymentsafety.openai.com/gpt-ada"
         },
         {
-          "title": "Research acceleration: The jagged frontier Research Nov 18, 2026",
-          "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+          "title": "Introducing GPT-6.2 Cyber Product Dec 21, 2026",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+        },
+        {
+          "title": "GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
         },
         {
           "title": "GPT-6.2",
@@ -1989,10 +2038,6 @@
         {
           "title": "GPT-6 Astra",
           "url": "https://openai.com/index/gpt-6-astra/"
-        },
-        {
-          "title": "GPT-5.6",
-          "url": "https://openai.com/index/gpt-5-6/"
         },
         {
           "title": "Deployment Safety (opens in a new window)",
@@ -2046,22 +2091,32 @@
         "https://chatgpt.com/codex/",
         "https://chatgpt.com/features/dots",
         "https://deploymentsafety.openai.com/",
+        "https://deploymentsafety.openai.com/gpt-ada",
         "https://developers.openai.com/api/docs",
         "https://developers.openai.com/api/docs/models",
         "https://openai.com/api/",
+        "https://openai.com/index/animating-worlds/",
+        "https://openai.com/index/chatgpt-financial-services-updates/",
         "https://openai.com/index/gpt-5-6/",
         "https://openai.com/index/gpt-6-astra/",
         "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+        "https://openai.com/index/gpt-ada-physics/",
         "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/",
         "https://openai.com/index/introducing-gpt-6-1-sol/",
         "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+        "https://openai.com/index/introducing-gpt-6-2-cyber/",
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
         "https://openai.com/index/introducing-medchembench/",
         "https://openai.com/index/introducing-shirudo/",
+        "https://openai.com/index/openai-safety-cases-update/",
+        "https://openai.com/index/opening-an-openai-office-in-canada/",
         "https://openai.com/index/people-must-remain-in-control-of-the-future/",
         "https://openai.com/index/perplexity-and-intelligence/",
         "https://openai.com/index/research-acceleration-jagged-frontier/",
         "https://openai.com/index/searching-for-distant-planets-with-astra/",
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/",
         "https://openai.com/index/the-silent-consensus/",
+        "https://openai.com/index/voyager/",
         "https://openai.com/news/safety-alignment/",
         "https://openai.com/news/security/",
         "https://openai.com/research/index/",
